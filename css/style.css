@@ -4,7 +4,11 @@
    ============================================ */
 
 /* Skip Link */
-.skip-link { position:absolute; top:-40px; left:0; background:var(--primary, #2ecc71); color:#fff; padding:8px 16px; z-index:10001; transition:top 0.3s; font-size:14px; text-decoration:none; }
+.skip-link { position:absolute; top: -60px;
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center; left:0; background:var(--primary, #2ecc71); color:#fff; padding:8px 16px; z-index:10001; transition:top 0.3s; font-size:14px; text-decoration:none; }
 .skip-link:focus { top:0; }
 
 :root {
