@@ -30,7 +30,9 @@
     "newBest": "YENİ REKOR!",
     "resetConfirm": "Tüm kayıtları sıfırlamak istediğinize emin misiniz?",
     "resetSuccess": "Kayıtlar sıfırlandı!",
-    "moreGames": "Daha fazla oyun"
+    "moreGames": "Daha fazla oyun",
+    "topScores": "En iyi 5 skor",
+    "clearScores": "Skorları sil"
   },
   "related": {
     "iqTest": "Hızlı IQ Testi",
@@ -90,5 +92,10 @@
     "audio": "Ses kullanılamıyor. Devam edebilirsiniz.",
     "network": "Bağlantınızı kontrol edip tekrar deneyin.",
     "general": "Bir şeyler ters gitti. Yenileyip tekrar deneyin."
+  },
+  "head": {
+    "title": "Snake Classic | DopaBrain",
+    "description": "Klasik yılan oyununun modern yeniden yapısı. Tarayıcıda ücretsiz, kayıt gerekmez.",
+    "name": "Snake Classic"
   }
 }

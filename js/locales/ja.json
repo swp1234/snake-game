@@ -30,7 +30,9 @@
     "newBest": "最高記録！",
     "resetConfirm": "すべての記録をリセットしますか？",
     "resetSuccess": "記録がリセットされました！",
-    "moreGames": "もっとゲーム"
+    "moreGames": "もっとゲーム",
+    "topScores": "上位5スコア",
+    "clearScores": "記録を消す"
   },
   "related": {
     "iqTest": "クイック IQテスト",
@@ -90,5 +92,10 @@
     "audio": "音声が利用できません。続行できます。",
     "network": "接続を確認して再試行してください。",
     "general": "問題が発生しました。更新するか再試行してください。"
+  },
+  "head": {
+    "title": "Snake Classic | DopaBrain",
+    "description": "クラシックヘビゲームの現代的リメイク。 登録不要、ブラウザで無料で使えます。",
+    "name": "Snake Classic"
   }
 }

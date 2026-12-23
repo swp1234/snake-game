@@ -30,7 +30,9 @@
     "newBest": "NOVO RECORDE!",
     "resetConfirm": "Tem certeza que deseja redefinir todos os registros?",
     "resetSuccess": "Registros redefinidos!",
-    "moreGames": "Mais jogos"
+    "moreGames": "Mais jogos",
+    "topScores": "5 melhores pontuações",
+    "clearScores": "Apagar pontuações"
   },
   "related": {
     "iqTest": "Teste de IQ Rápido",
@@ -90,5 +92,10 @@
     "audio": "Áudio indisponível. Você pode continuar.",
     "network": "Verifique sua conexão e tente novamente.",
     "general": "Algo deu errado. Atualize ou tente novamente."
+  },
+  "head": {
+    "title": "Snake Classic | DopaBrain",
+    "description": "Reedição moderna do clássico jogo de cobra. Grátis no navegador e sem cadastro.",
+    "name": "Snake Classic"
   }
 }

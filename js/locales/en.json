@@ -30,7 +30,9 @@
     "newBest": "NEW BEST!",
     "resetConfirm": "Are you sure you want to reset all records?",
     "resetSuccess": "Records reset!",
-    "moreGames": "More Games"
+    "moreGames": "More Games",
+    "topScores": "Top 5 scores",
+    "clearScores": "Clear scores"
   },
   "related": {
     "iqTest": "Quick IQ Test",
@@ -90,5 +92,10 @@
     "audio": "Audio unavailable. You can still continue.",
     "network": "Please check your connection and try again.",
     "general": "Something went wrong. Please refresh or try again."
+  },
+  "head": {
+    "title": "Snake Game - Free Online Classic Snake | DopaBrain",
+    "description": "Play the classic Snake game reimagined with neon graphics and smooth controls. Free online arcade game with multiple modes. Challenge your high score on DopaBrain!",
+    "name": "Snake Classic"
   }
 }

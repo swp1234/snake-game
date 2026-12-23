@@ -1178,3 +1178,30 @@ input:focus-visible,
 }
 
 [data-domain="brain"] .tap-hint { color: #fff !important; -webkit-text-fill-color: #fff; opacity: 1; }
+
+/* 점수 순위 */
+.leaderboard-section {
+    width: min(100%, 366px);
+    margin: 16px auto 0;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+    color: var(--text);
+}
+.leaderboard-section[hidden] { display: none; }
+.leaderboard-title { font-weight: 700; margin-bottom: 8px; }
+.leaderboard-item { display: flex; align-items: center; gap: 10px; min-height: 36px; }
+.leaderboard-item.highlight { font-weight: 700; }
+.leaderboard-item .score-date { margin-inline-start: auto; font-size: 0.85rem; color: var(--text-sec); }
+.leaderboard-section .reset-btn {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: transparent;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+}

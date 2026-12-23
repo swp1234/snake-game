@@ -30,7 +30,9 @@
     "newBest": "REKOR BARU!",
     "resetConfirm": "Yakin ingin mereset semua rekor?",
     "resetSuccess": "Rekor direset!",
-    "moreGames": "Game lainnya"
+    "moreGames": "Game lainnya",
+    "topScores": "5 skor tertinggi",
+    "clearScores": "Hapus skor"
   },
   "related": {
     "iqTest": "Tes IQ Cepat",
@@ -90,5 +92,10 @@
     "audio": "Audio tidak tersedia. Anda dapat melanjutkan.",
     "network": "Periksa koneksi Anda dan coba lagi.",
     "general": "Terjadi kesalahan. Muat ulang atau coba lagi."
+  },
+  "head": {
+    "title": "Snake Classic | DopaBrain",
+    "description": "Remake modern dari permainan ular klasik. Gratis di browser, tanpa mendaftar.",
+    "name": "Snake Classic"
   }
 }

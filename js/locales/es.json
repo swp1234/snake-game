@@ -30,7 +30,9 @@
     "newBest": "¡NUEVO RÉCORD!",
     "resetConfirm": "¿Seguro que quieres reiniciar todos los récords?",
     "resetSuccess": "¡Récords reiniciados!",
-    "moreGames": "Más juegos"
+    "moreGames": "Más juegos",
+    "topScores": "5 mejores puntuaciones",
+    "clearScores": "Borrar puntuaciones"
   },
   "related": {
     "iqTest": "Prueba de IQ Rápida",
@@ -90,5 +92,10 @@
     "audio": "Audio no disponible. Puede continuar.",
     "network": "Verifique su conexión e inténtelo de nuevo.",
     "general": "Algo salió mal. Actualice o inténtelo de nuevo."
+  },
+  "head": {
+    "title": "Snake Classic | DopaBrain",
+    "description": "Juego de serpiente clásico remasterizado. Gratis en tu navegador y sin registro.",
+    "name": "Snake Classic"
   }
 }

@@ -30,7 +30,9 @@
     "newBest": "新纪录！",
     "resetConfirm": "确定要重置所有记录吗？",
     "resetSuccess": "记录已重置！",
-    "moreGames": "更多游戏"
+    "moreGames": "更多游戏",
+    "topScores": "最高分前五名",
+    "clearScores": "清除记录"
   },
   "related": {
     "iqTest": "快速智商测试",
@@ -90,5 +92,10 @@
     "audio": "音频不可用，可继续使用。",
     "network": "请检查网络连接后重试。",
     "general": "出现问题，请刷新或重试。"
+  },
+  "head": {
+    "title": "Snake Classic | DopaBrain",
+    "description": "经典贪吃蛇游戏现代重制版。 无需注册，在浏览器中免费使用。",
+    "name": "Snake Classic"
   }
 }

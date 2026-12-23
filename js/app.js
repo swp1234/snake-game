@@ -892,7 +892,7 @@ class SnakeGame {
         });
 
         // Check for new record
-        const isNewRecord = leaderboardResult.isNewRecord;
+        const isNewRecord = leaderboardResult.isNewRecord && this.score > 0;
         if (isNewRecord) {
             this.highScore = this.score;
             localStorage.setItem('snake_highscore', this.highScore);
@@ -1336,12 +1336,13 @@ SnakeGame.prototype.displayLeaderboard = function(leaderboardResult) {
         gameoverScreen.appendChild(leaderboardContainer);
     }
 
-    // Get top scores
-    const topScores = this.leaderboard.getTopScores(5);
+    // A round without points is not a record
+    const topScores = this.leaderboard.getTopScores(5).filter((entry) => entry.score > 0);
+    leaderboardContainer.hidden = topScores.length === 0;
     const currentScore = parseInt(document.getElementById('go-score').textContent);
 
     // Build leaderboard HTML
-    let html = '<div class="leaderboard-title">🏆 Top 5 Scores</div>';
+    let html = '<div class="leaderboard-title">🏆 ' + window.i18n.t('game.topScores') + '</div>';
     html += '<div class="leaderboard-list">';
 
     topScores.forEach((entry, index) => {
@@ -1359,7 +1360,7 @@ SnakeGame.prototype.displayLeaderboard = function(leaderboardResult) {
     });
 
     html += '</div>';
-    html += '<button id="reset-leaderboard-btn" class="reset-btn">Reset Records</button>';
+    html += '<button id="reset-leaderboard-btn" class="reset-btn">' + window.i18n.t('game.clearScores') + '</button>';
 
     leaderboardContainer.innerHTML = html;
 
