@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="light" data-dopabrain-theme="d" data-domain="brain" data-tone="game">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -101,7 +101,7 @@
 
     <!-- PWA -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#27ae60">
+    <meta name="theme-color" content="#E4EDF2">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="icon" type="image/svg+xml" href="icon-192.svg">
@@ -118,6 +118,8 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
 
+  <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
+  <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <div class="app-loader" id="app-loader">
@@ -149,7 +151,7 @@
         <div class="screen menu-screen active" id="menu-screen">
             <div class="menu-content">
                 <div class="game-logo">
-                    <span class="logo-snake">🐍</span>
+                    <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/snake-game.svg" alt="" width="240" height="180"></div>
                     <h1>SNAKE CLASSIC</h1>
                     <p class="logo-sub" data-i18n="menu.subtitle">클래식 뱀 게임</p>
                 </div>
@@ -268,27 +270,6 @@
                     </div>
                 </div>
 
-                <div class="related-tests">
-                    <h3 data-i18n="game.moreGames">More Games</h3>
-                    <div class="related-grid">
-                        <a href="/flappy-bird/" class="related-card" style="--card-color: #f1c40f">
-                            <span class="related-emoji">🐤</span>
-                            <span class="related-name" data-i18n="related.flappyBird">Flappy Bird</span>
-                        </a>
-                        <a href="/zigzag-runner/" class="related-card" style="--card-color: #9b59b6">
-                            <span class="related-emoji">⚡</span>
-                            <span class="related-name" data-i18n="related.zigzagRunner">Zigzag Runner</span>
-                        </a>
-                        <a href="/maze-runner/" class="related-card" style="--card-color: #2ecc71">
-                            <span class="related-emoji">🏃</span>
-                            <span class="related-name" data-i18n="related.mazeRunner">Maze Runner</span>
-                        </a>
-                        <a href="/stack-tower/" class="related-card" style="--card-color: #e67e22">
-                            <span class="related-emoji">🏗️</span>
-                            <span class="related-name" data-i18n="related.stackTower">Stack Tower</span>
-                        </a>
-                    </div>
-                </div>
             </div>
 
         </div>
