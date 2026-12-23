@@ -97,5 +97,11 @@
     "title": "Snake Classic | DopaBrain",
     "description": "Juego de serpiente clásico remasterizado. Gratis en tu navegador y sin registro.",
     "name": "Snake Classic"
+  },
+  "help": {
+    "title": "Cómo jugar a Snake y sumar más puntos",
+    "p1": "Muévete con las flechas, WASD o deslizando el dedo. En el modo con paredes la partida termina al tocar un borde. En el modo infinito sales por el otro lado, pero a partir de 50 puntos aparecen obstáculos.",
+    "p2": "Come otra vez en menos de tres segundos para encadenar un combo que suma puntos extra en cada bocado. La serpiente acelera al crecer: usa el centro al principio y sigue tu propia cola cuando falte espacio.",
+    "p3": "Tras comer pueden aparecer potenciadores: lento, fantasma, puntos dobles y escudo. Recoge los que estén de camino; perseguir uno lejano suele dejarte atrapado."
   }
 }

@@ -97,5 +97,11 @@
     "title": "Snake Classic | DopaBrain",
     "description": "Remake moderne du jeu de serpent classique. Gratuit dans le navigateur, sans inscription.",
     "name": "Snake Classic"
+  },
+  "help": {
+    "title": "Comment jouer à Snake et marquer plus de points",
+    "p1": "Dirigez le serpent avec les flèches, WASD ou en glissant le doigt. En mode mur, toucher un bord met fin à la partie. En mode infini, vous ressortez de l’autre côté, mais des obstacles apparaissent dès 50 points.",
+    "p2": "Mangez à nouveau dans les trois secondes pour lancer un combo qui ajoute des points à chaque bouchée. Le serpent accélère en grandissant : profitez du centre au début, puis suivez votre queue quand l’espace manque.",
+    "p3": "Après une bouchée, des bonus apparaissent parfois : ralenti, fantôme, points doublés et bouclier. Prenez ceux qui sont sur votre route ; courir après un bonus éloigné mène souvent au piège."
   }
 }

@@ -97,5 +97,11 @@
     "title": "Snake Classic | DopaBrain",
     "description": "Remake modern dari permainan ular klasik. Gratis di browser, tanpa mendaftar.",
     "name": "Snake Classic"
+  },
+  "help": {
+    "title": "Cara bermain Snake dan menaikkan skor",
+    "p1": "Arahkan dengan tombol panah, WASD, atau usapan. Di Mode Dinding, permainan berakhir saat menabrak tepi. Di Mode Tanpa Batas, ular keluar dari sisi lain, tetapi rintangan mulai muncul setelah 50 poin.",
+    "p2": "Makan lagi dalam tiga detik untuk membuat kombo yang menambah poin bonus di setiap gigitan. Ular makin cepat saat memanjang, jadi pakai area tengah di awal dan ikuti ekor sendiri saat ruang menyempit.",
+    "p3": "Setelah makan, kadang muncul bantuan: lambat, hantu, poin ganda, dan perisai. Ambil yang searah jalur; mengejar yang jauh sering membuat ular terjebak."
   }
 }

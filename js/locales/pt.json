@@ -97,5 +97,11 @@
     "title": "Snake Classic | DopaBrain",
     "description": "Reedição moderna do clássico jogo de cobra. Grátis no navegador e sem cadastro.",
     "name": "Snake Classic"
+  },
+  "help": {
+    "title": "Como jogar Snake e fazer mais pontos",
+    "p1": "Use as setas, WASD ou deslize o dedo. No modo com paredes, a partida acaba ao bater na borda. No modo infinito, você sai do outro lado, mas surgem obstáculos a partir de 50 pontos.",
+    "p2": "Coma de novo em até três segundos para criar um combo, que dá pontos extras a cada mordida. A cobra acelera ao crescer: aproveite o centro no começo e siga a própria cauda quando faltar espaço.",
+    "p3": "Depois de comer, podem surgir bônus: lentidão, fantasma, pontos em dobro e escudo. Pegue os que estiverem no caminho; perseguir um distante costuma deixar você preso."
   }
 }

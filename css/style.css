@@ -233,12 +233,13 @@ body {
 
 /* === Menu Screen === */
 .menu-screen {
+    overflow-y: auto;
     padding: 12px;
     justify-content: space-between;
 }
 
 .menu-content {
-    flex: 1;
+    flex: 1 0 auto;
     display: flex;
     flex-direction: column;
     justify-content: center;

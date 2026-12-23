@@ -97,5 +97,11 @@
     "title": "Snake Classic | DopaBrain",
     "description": "Klasik yılan oyununun modern yeniden yapısı. Tarayıcıda ücretsiz, kayıt gerekmez.",
     "name": "Snake Classic"
+  },
+  "help": {
+    "title": "Yılan nasıl oynanır, puan nasıl artar",
+    "p1": "Ok tuşları, WASD ya da kaydırma ile yön verin. Duvar modunda kenara çarpınca oyun biter. Sonsuz modda karşı taraftan çıkarsınız, ancak 50 puandan sonra engeller belirmeye başlar.",
+    "p2": "Üç saniye içinde yeniden yerseniz kombo oluşur ve her lokma ek puan getirir. Yılan uzadıkça hızlanır; başta ortadaki boş alanı kullanın, yer daralınca kendi kuyruğunuzu izleyin.",
+    "p3": "Yemekten sonra ara sıra güçlendirmeler çıkar: yavaşlatma, hayalet, çift puan ve kalkan. Yolunuzun üstündekileri alın; uzaktakini kovalamak çoğu zaman sıkışmanıza yol açar."
   }
 }

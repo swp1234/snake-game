@@ -97,5 +97,11 @@
     "title": "Snake Game - Free Online Classic Snake | DopaBrain",
     "description": "Play the classic Snake game reimagined with neon graphics and smooth controls. Free online arcade game with multiple modes. Challenge your high score on DopaBrain!",
     "name": "Snake Classic"
+  },
+  "help": {
+    "title": "How to play Snake and score higher",
+    "p1": "Steer with the arrow keys, WASD or a swipe. In Wall Mode the run ends when you hit an edge. In Infinite Mode you come out on the other side, but obstacles start to appear once you reach 50 points.",
+    "p2": "Eat again within three seconds to build a combo, which adds bonus points to every bite. The snake speeds up as it grows, so use the open middle early and follow your own tail when space gets tight.",
+    "p3": "Power-ups appear at random after a bite: Slow, Ghost, Double Points and Shield. Save a detour for the ones close to your path; chasing a far one is a common way to get trapped."
   }
 }

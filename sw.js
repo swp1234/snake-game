@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'snake-classic-';
-const CACHE_NAME = 'snake-classic-v9-brain-theme';
+const CACHE_NAME = 'snake-classic-v10-brain-theme';
 const APP_PATH = new URL('./', self.location.href).pathname;
 const ASSETS_TO_CACHE = [
     './', './index.html', './manifest.json', './css/style.css', './assets/bg-opt.jpg',
