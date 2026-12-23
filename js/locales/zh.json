@@ -33,10 +33,8 @@
     "moreGames": "更多游戏"
   },
   "related": {
-    "flappyBird": "飞翔的小鸟",
-    "zigzagRunner": "之字跑者",
-    "mazeRunner": "迷宫跑者",
-    "stackTower": "叠叠塔"
+    "iqTest": "快速智商测试",
+    "colorBlindness": "色觉测试"
   },
   "hud": {
     "wallMode": "墙壁模式",

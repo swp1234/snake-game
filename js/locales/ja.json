@@ -33,10 +33,8 @@
     "moreGames": "もっとゲーム"
   },
   "related": {
-    "flappyBird": "フラッピーバード",
-    "zigzagRunner": "ジグザグランナー",
-    "mazeRunner": "迷路ランナー",
-    "stackTower": "スタックタワー"
+    "iqTest": "クイック IQテスト",
+    "colorBlindness": "色覚テスト"
   },
   "hud": {
     "wallMode": "ウォールモード",

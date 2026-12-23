@@ -33,10 +33,8 @@
     "moreGames": "Mehr Spiele"
   },
   "related": {
-    "flappyBird": "Flappy Bird",
-    "zigzagRunner": "Zickzack-Läufer",
-    "mazeRunner": "Labyrinth-Läufer",
-    "stackTower": "Stapelturm"
+    "iqTest": "Schneller IQ-Test",
+    "colorBlindness": "Farbempfindlichkeitstest"
   },
   "hud": {
     "wallMode": "Wandmodus",

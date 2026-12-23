@@ -33,10 +33,8 @@
     "moreGames": "Ещё игры"
   },
   "related": {
-    "flappyBird": "Флэппи Берд",
-    "zigzagRunner": "Зигзаг Бегун",
-    "mazeRunner": "Лабиринт",
-    "stackTower": "Стек Башня"
+    "iqTest": "Быстрый тест IQ",
+    "colorBlindness": "Тест цветового зрения"
   },
   "hud": {
     "wallMode": "Режим стен",
