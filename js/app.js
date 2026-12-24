@@ -25,7 +25,7 @@
   let game;
   function newGame() {
     const snake = [7, 6, 5].map(x => ({ x, y: 3 }));
-    game = { phase: "ready", snake, before: snake, way: WAYS.right, turns: [], apple: { x: 11, y: 3 }, gold: null, scissors: null, blocks: [], bumps: [], cut: [], score: 0, apples: 0, moves: 0, clock: 0, held: false, reason: "", record: false };
+    game = { phase: "ready", snake, before: snake, way: WAYS.right, turns: [], apple: { x: 11, y: 3 }, gold: null, scissors: null, blocks: [], bumps: [], cut: [], score: 0, apples: 0, moves: 0, cuts: 0, nextCut: 15, clock: 0, held: false, reason: "", record: false };
     render();
   }
   function freeCell(fits = () => true) {
@@ -76,7 +76,8 @@
       else game.apple = freeCell();
       if (!game.apple) { finish("full"); return; }
       if (game.apples % 5 === 0 && !game.gold) { game.gold = freeCell(); if (game.gold) game.gold.left = 45; }
-      if (game.apples % 12 === 0 && !game.scissors) { game.scissors = freeCell(); if (game.scissors) game.scissors.left = 60; }
+      // Scissors come after 15, 35, 60, 90 apples and so on, so the snake still gets longer over a run.
+      if (game.apples === game.nextCut) { game.cuts++; game.nextCut += 15 + 5 * game.cuts; game.scissors = freeCell(); if (game.scissors) game.scissors.left = 60; }
       if (saved.mode === "blocks" && game.apples % 4 === 0) addBlock();
     } else game.snake.pop();
     if (game.scissors && same(cell, game.scissors)) {
