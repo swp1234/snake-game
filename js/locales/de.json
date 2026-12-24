@@ -34,6 +34,12 @@
   "left": "Links",
   "right": "Rechts"
  },
+ "rule": {
+  "aim": "Friss Äpfel und werde länger.",
+  "walls": "Bei Wand oder Schwanz ist Schluss.",
+  "open": "Am eigenen Schwanz ist Schluss.",
+  "blocks": "Bei Wand, Block oder Schwanz ist Schluss."
+ },
  "end": {
   "wall": "Du bist gegen die Wand gestoßen",
   "tail": "Du hast dir in den Schwanz gebissen",

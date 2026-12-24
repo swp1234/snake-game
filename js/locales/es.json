@@ -34,6 +34,12 @@
   "left": "Izquierda",
   "right": "Derecha"
  },
+ "rule": {
+  "aim": "Come manzanas para crecer.",
+  "walls": "Si chocas con la pared o tu cola, se acaba.",
+  "open": "Si chocas con tu cola, se acaba.",
+  "blocks": "Si chocas con la pared, un bloque o tu cola, se acaba."
+ },
  "end": {
   "wall": "Has chocado con la pared",
   "tail": "Has chocado con tu cola",

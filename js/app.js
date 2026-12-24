@@ -237,6 +237,7 @@
     document.querySelectorAll("#speeds button").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.speed === saved.speed)));
     $("ready").hidden = !ready;
     $("startText").textContent = t(matchMedia("(pointer: coarse)").matches ? "play.touch" : "play.keys");
+    $("ruleText").textContent = `${t("rule.aim")}\n${t(`rule.${saved.mode}`)}`;
     $("paused").hidden = !paused;
     $("result").hidden = !over;
     $("stage").classList.toggle("over", over);
@@ -249,7 +250,7 @@
     const goal = nextGoal();
     $("resultTitle").textContent = t(`end.${game.reason}`);
     $("resultScore").textContent = t("end.score", { n: game.score });
-    $("resultNote").textContent = game.record ? t("end.record") : t("end.toGoal", { n: goal - game.score, g: goal });
+    $("resultNote").textContent = game.record ? t("end.record") : !game.score ? t("play.goal", { n: goal }) : t("end.toGoal", { n: goal - game.score, g: goal });
     $("resultTip").textContent = game.reason === "full" ? "" : t(`tip.${game.reason}`);
     $("share-status").textContent = "";
     $("after").hidden = false;

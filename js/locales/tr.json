@@ -34,6 +34,12 @@
   "left": "Sol",
   "right": "Sağ"
  },
+ "rule": {
+  "aim": "Elma yiyip uzayın.",
+  "walls": "Duvara ya da kuyruğunuza çarparsanız oyun biter.",
+  "open": "Kuyruğunuza çarparsanız oyun biter.",
+  "blocks": "Duvara, engele ya da kuyruğunuza çarparsanız oyun biter."
+ },
  "end": {
   "wall": "Duvara çarptınız",
   "tail": "Kuyruğunuza çarptınız",

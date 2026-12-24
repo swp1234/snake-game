@@ -34,6 +34,12 @@
   "left": "Gauche",
   "right": "Droite"
  },
+ "rule": {
+  "aim": "Mangez des pommes pour grandir.",
+  "walls": "Un mur ou votre queue, et c’est fini.",
+  "open": "Touchez votre queue, et c’est fini.",
+  "blocks": "Un mur, un bloc ou votre queue, et c’est fini."
+ },
  "end": {
   "wall": "Vous avez heurté le mur",
   "tail": "Vous avez heurté votre queue",

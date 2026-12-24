@@ -34,6 +34,12 @@
   "left": "Kiri",
   "right": "Kanan"
  },
+ "rule": {
+  "aim": "Makan apel supaya makin panjang.",
+  "walls": "Kena dinding atau ekor, permainan selesai.",
+  "open": "Kena ekor, permainan selesai.",
+  "blocks": "Kena dinding, rintangan, atau ekor, permainan selesai."
+ },
  "end": {
   "wall": "Kamu menabrak dinding",
   "tail": "Kamu menabrak ekormu",
@@ -58,7 +64,7 @@
  "related": {
   "title": "Coba ini berikutnya",
   "animal": "Tes Kepribadian Hewan",
-  "animalLine": "Temukan hewan batin Anda",
+  "animalLine": "Temukan hewan batinmu",
   "color": "Tes Sensitivitas Warna",
   "iq": "Tes IQ Cepat",
   "mines": "Minesweeper"
@@ -72,6 +78,6 @@
   "skip": "Langsung ke konten",
   "theme": "Ganti terang atau gelap",
   "lang": "Ganti bahasa",
-  "home": "DopaBrain Beranda"
+  "home": "Beranda DopaBrain"
  }
 }

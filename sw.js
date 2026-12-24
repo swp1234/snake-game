@@ -1,10 +1,10 @@
-const CACHE_NAME = 'snake-classic-v12-scissors';
+const CACHE_NAME = 'snake-classic-v13-rules';
 const SCOPE = '/snake-game/';
 const ASSETS = [
   SCOPE,
-  SCOPE + 'css/style.css?v=20261225',
-  SCOPE + 'js/i18n.js?v=20261225',
-  SCOPE + 'js/app.js?v=20261225b',
+  SCOPE + 'css/style.css?v=20261225c',
+  SCOPE + 'js/i18n.js?v=20261225c',
+  SCOPE + 'js/app.js?v=20261225c',
   SCOPE + 'manifest.json',
   SCOPE + 'icon-192.svg'
 ];

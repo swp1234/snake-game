@@ -34,6 +34,12 @@
   "left": "Esquerda",
   "right": "Direita"
  },
+ "rule": {
+  "aim": "Coma maçãs para crescer.",
+  "walls": "Bateu na parede ou na cauda, acabou.",
+  "open": "Bateu na cauda, acabou.",
+  "blocks": "Bateu na parede, em um bloco ou na cauda, acabou."
+ },
  "end": {
   "wall": "Você bateu na parede",
   "tail": "Você bateu na cauda",

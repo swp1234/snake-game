@@ -34,6 +34,12 @@
   "left": "Left",
   "right": "Right"
  },
+ "rule": {
+  "aim": "Eat apples to grow.",
+  "walls": "Hit a wall or your tail and it’s over.",
+  "open": "Hit your tail and it’s over.",
+  "blocks": "Hit a wall, a block or your tail and it’s over."
+ },
  "end": {
   "wall": "You hit the wall",
   "tail": "You hit your tail",
