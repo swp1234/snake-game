@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Memuat...",
-    "skipLink": "Lewati ke konten"
-  },
-  "menu": {
-    "subtitle": "Permainan Ular Klasik",
-    "highScore": "Skor Tertinggi",
-    "startGame": "Mulai Permainan",
-    "modes": "🎮 Mode Permainan",
-    "stats": "📊 Statistik",
-    "hint": "Gunakan tombol panah/WASD atau geser untuk mengontrol",
-    "home": "Beranda DopaBrain"
-  },
-  "screens": {
-    "back": "← Kembali",
-    "modes": "Mode Permainan",
-    "stats": "Statistik"
-  },
-  "modes": {
-    "wall": "Mode Dinding",
-    "wallDesc": "Permainan berakhir jika Anda menabrak dinding",
-    "infinite": "Mode Tak Terbatas",
-    "infiniteDesc": "Anda dapat melewati dinding"
-  },
-  "game": {
-    "tapToStart": "Ketuk untuk memulai!",
-    "back": "Beranda DopaBrain",
-    "gameOver": "Permainan Berakhir",
-    "newBest": "REKOR BARU!",
-    "resetConfirm": "Yakin ingin mereset semua rekor?",
-    "resetSuccess": "Rekor direset!",
-    "moreGames": "Game lainnya",
-    "topScores": "5 skor tertinggi",
-    "clearScores": "Hapus skor"
-  },
-  "related": {
-    "iqTest": "Tes IQ Cepat",
-    "colorBlindness": "Tes Sensitivitas Warna"
-  },
-  "hud": {
-    "wallMode": "Mode Dinding",
-    "infiniteMode": "Mode Tak Terbatas"
-  },
-  "pause": {
-    "title": "Jeda",
-    "resume": "Lanjutkan",
-    "quit": "Menu"
-  },
-  "gameover": {
-    "title": "Permainan Berakhir 💥",
-    "score": "Skor",
-    "best": "Terbaik",
-    "newRecord": "🎉 Rekor Baru!",
-    "retry": "Coba Lagi",
-    "share": "📤 Bagikan",
-    "menu": "🏠 Menu"
-  },
-  "stats_detail": {
-    "highScore": "Skor Tertinggi",
-    "gamesPlayed": "Game Dimainkan",
-    "foodEaten": "Makanan Dimakan",
-    "survivalTime": "Total Bertahan",
-    "minuteUnit": "menit"
-  },
-  "recommendations": {
-    "title": "Coba Juga Ini"
-  },
-  "ranks": {
-    "beginner": "Pemula Pelatih Ular",
-    "apprentice": "Magang Pelatih Ular",
-    "expert": "Ahli Pelatih Ular",
-    "master": "Master Pelatih Ular",
-    "legend": "Master Ular Legendaris",
-    "god": "Dewa Permainan Ular"
-  },
-  "foods": {
-    "apple": "Apel",
-    "bonus": "Bonus",
-    "diamond": "Berlian"
-  },
-  "powerups": {
-    "slow": "Lambat",
-    "ghost": "Hantu",
-    "double": "Poin ganda",
-    "shield": "Perisai"
-  },
-  "error": {
-    "storage": "Beberapa fitur mungkin terbatas dalam mode privat.",
-    "data": "Kesalahan memuat data. Silakan muat ulang.",
-    "canvas": "Masalah rendering grafis. Silakan coba lagi.",
-    "audio": "Audio tidak tersedia. Anda dapat melanjutkan.",
-    "network": "Periksa koneksi Anda dan coba lagi.",
-    "general": "Terjadi kesalahan. Muat ulang atau coba lagi."
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "Remake modern dari permainan ular klasik. Gratis di browser, tanpa mendaftar.",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "Cara bermain Snake dan menaikkan skor",
-    "p1": "Arahkan dengan tombol panah, WASD, atau usapan. Di Mode Dinding, permainan berakhir saat menabrak tepi. Di Mode Tanpa Batas, ular keluar dari sisi lain, tetapi rintangan mulai muncul setelah 50 poin.",
-    "p2": "Makan lagi dalam tiga detik untuk membuat kombo yang menambah poin bonus di setiap gigitan. Ular makin cepat saat memanjang, jadi pakai area tengah di awal dan ikuti ekor sendiri saat ruang menyempit.",
-    "p3": "Setelah makan, kadang muncul bantuan: lambat, hantu, poin ganda, dan perisai. Ambil yang searah jalur; mengejar yang jauh sering membuat ular terjebak."
-  }
+ "meta": {
+  "title": "Game Ular - Main Snake Online Gratis | DopaBrain",
+  "description": "Makan apel, hindari ekormu, dan lihat seberapa panjang ularmu. Game ular gratis tanpa daftar."
+ },
+ "app": {
+  "title": "Game Ular"
+ },
+ "mode": {
+  "pickMode": "Pilih arena",
+  "walls": "Ada dinding",
+  "open": "Tanpa dinding",
+  "blocks": "Rintangan"
+ },
+ "speed": {
+  "pickSpeed": "Pilih kecepatan",
+  "slow": "Pelan",
+  "normal": "Normal",
+  "fast": "Cepat"
+ },
+ "play": {
+  "touch": "Geser atau ketuk panah untuk mulai",
+  "keys": "Tekan tombol panah untuk mulai",
+  "gold": "Apel emas: 3 poin, tapi cepat hilang",
+  "scissors": "Gunting memotong ekor jadi separuh",
+  "goal": "Target {n}",
+  "best": "Terbaik {n}",
+  "pause": "Jeda",
+  "resume": "Lanjutkan",
+  "paused": "Dijeda",
+  "sound": "Suara",
+  "up": "Atas",
+  "down": "Bawah",
+  "left": "Kiri",
+  "right": "Kanan"
+ },
+ "end": {
+  "wall": "Kamu menabrak dinding",
+  "tail": "Kamu menabrak ekormu",
+  "block": "Kamu menabrak rintangan",
+  "full": "Seluruh arena sudah penuh!",
+  "record": "Rekor baru!",
+  "toGoal": "Tinggal {n} lagi untuk mencapai {g}.",
+  "score": "{n} poin",
+  "again": "Main lagi"
+ },
+ "tip": {
+  "wall": "Sisakan satu kotak dari dinding supaya ada ruang untuk belok.",
+  "tail": "Kalau sudah panjang, ikuti ekormu, jangan masuk ke tengah.",
+  "block": "Sebelum melewati rintangan, lihat dulu jalan keluarnya."
+ },
+ "share": {
+  "button": "Bagikan",
+  "copied": "Tersalin!",
+  "error": "Tautan tidak tersalin. Salin alamat dari peramban.",
+  "text": "Aku dapat {n} poin di Game Ular! Bisa lebih panjang?"
+ },
+ "related": {
+  "title": "Coba ini berikutnya",
+  "animal": "Tes Kepribadian Hewan",
+  "animalLine": "Temukan hewan batin Anda",
+  "color": "Tes Sensitivitas Warna",
+  "iq": "Tes IQ Cepat",
+  "mines": "Minesweeper"
+ },
+ "help": {
+  "title": "Cara bermain Snake dan menaikkan skor",
+  "p1": "Gerakkan ular dengan tombol panah, WASD, geseran, atau tombol di layar. Setiap apel memberi 1 poin, menambah ekor satu kotak, dan sedikit mempercepat permainan. Tanpa dinding, ular keluar dari sisi seberang. Di arena rintangan, satu rintangan muncul setiap empat apel.",
+  "p2": "Ambil apel emas dan gunting hanya kalau searah jalanmu. Saat ekor sudah panjang, bergeraklah bolak-balik dari tepi dan biarkan bagian tengah kosong supaya bertahan lebih lama."
+ },
+ "ui": {
+  "skip": "Langsung ke konten",
+  "theme": "Ganti terang atau gelap",
+  "lang": "Ganti bahasa",
+  "home": "DopaBrain Beranda"
+ }
 }

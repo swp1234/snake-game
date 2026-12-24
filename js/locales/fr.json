@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Chargement...",
-    "skipLink": "Aller au contenu"
-  },
-  "menu": {
-    "subtitle": "Jeu de Serpent Classique",
-    "highScore": "Meilleur Score",
-    "startGame": "Commencer le jeu",
-    "modes": "🎮 Modes de jeu",
-    "stats": "📊 Statistiques",
-    "hint": "Utilisez les flèches/WASD ou balayez pour contrôler",
-    "home": "Accueil DopaBrain"
-  },
-  "screens": {
-    "back": "← Retour",
-    "modes": "Modes de jeu",
-    "stats": "Statistiques"
-  },
-  "modes": {
-    "wall": "Mode mur",
-    "wallDesc": "Fin du jeu si vous frappez le mur",
-    "infinite": "Mode infini",
-    "infiniteDesc": "Vous pouvez passer à travers les murs"
-  },
-  "game": {
-    "tapToStart": "Appuyez pour commencer!",
-    "back": "Accueil DopaBrain",
-    "gameOver": "Fin du jeu",
-    "newBest": "NOUVEAU RECORD !",
-    "resetConfirm": "Êtes-vous sûr de vouloir réinitialiser tous les records ?",
-    "resetSuccess": "Records réinitialisés !",
-    "moreGames": "Plus de jeux",
-    "topScores": "Les 5 meilleurs scores",
-    "clearScores": "Effacer les scores"
-  },
-  "related": {
-    "iqTest": "Test de QI Rapide",
-    "colorBlindness": "Test de Sensibilité aux Couleurs"
-  },
-  "hud": {
-    "wallMode": "Mode Mur",
-    "infiniteMode": "Mode Infini"
-  },
-  "pause": {
-    "title": "Pause",
-    "resume": "Reprendre",
-    "quit": "Menu"
-  },
-  "gameover": {
-    "title": "Fin du jeu 💥",
-    "score": "Score",
-    "best": "Meilleur",
-    "newRecord": "🎉 Nouveau record!",
-    "retry": "Réessayer",
-    "share": "📤 Partager",
-    "menu": "🏠 Menu"
-  },
-  "stats_detail": {
-    "highScore": "Meilleur score",
-    "gamesPlayed": "Parties jouées",
-    "foodEaten": "Nourriture mangée",
-    "survivalTime": "Temps total",
-    "minuteUnit": "min"
-  },
-  "recommendations": {
-    "title": "Essayez-le aussi"
-  },
-  "ranks": {
-    "beginner": "Entraîneur de serpent débutant",
-    "apprentice": "Apprenti entraîneur de serpent",
-    "expert": "Entraîneur de serpent expert",
-    "master": "Maître entraîneur de serpent",
-    "legend": "Maître serpent légendaire",
-    "god": "Dieu du jeu des serpents"
-  },
-  "foods": {
-    "apple": "Pomme",
-    "bonus": "Bonus",
-    "diamond": "Diamant"
-  },
-  "powerups": {
-    "slow": "Lent",
-    "ghost": "Fantôme",
-    "double": "Points doubles",
-    "shield": "Bouclier"
-  },
-  "error": {
-    "storage": "Certaines fonctions peuvent être limitées en mode privé.",
-    "data": "Erreur de chargement. Veuillez rafraîchir la page.",
-    "canvas": "Problème de rendu graphique. Veuillez réessayer.",
-    "audio": "Audio indisponible. Vous pouvez continuer.",
-    "network": "Vérifiez votre connexion et réessayez.",
-    "general": "Un problème est survenu. Rafraîchissez ou réessayez."
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "Remake moderne du jeu de serpent classique. Gratuit dans le navigateur, sans inscription.",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "Comment jouer à Snake et marquer plus de points",
-    "p1": "Dirigez le serpent avec les flèches, WASD ou en glissant le doigt. En mode mur, toucher un bord met fin à la partie. En mode infini, vous ressortez de l’autre côté, mais des obstacles apparaissent dès 50 points.",
-    "p2": "Mangez à nouveau dans les trois secondes pour lancer un combo qui ajoute des points à chaque bouchée. Le serpent accélère en grandissant : profitez du centre au début, puis suivez votre queue quand l’espace manque.",
-    "p3": "Après une bouchée, des bonus apparaissent parfois : ralenti, fantôme, points doublés et bouclier. Prenez ceux qui sont sur votre route ; courir après un bonus éloigné mène souvent au piège."
-  }
+ "meta": {
+  "title": "Jeu du serpent - Snake gratuit en ligne | DopaBrain",
+  "description": "Mangez des pommes, évitez votre queue et voyez jusqu’où vous grandirez. Jeu Snake gratuit, sans inscription."
+ },
+ "app": {
+  "title": "Jeu du serpent"
+ },
+ "mode": {
+  "pickMode": "Choisir le terrain",
+  "walls": "Avec murs",
+  "open": "Sans murs",
+  "blocks": "Avec blocs"
+ },
+ "speed": {
+  "pickSpeed": "Choisir la vitesse",
+  "slow": "Lent",
+  "normal": "Normal",
+  "fast": "Rapide"
+ },
+ "play": {
+  "touch": "Glissez ou touchez une flèche pour partir",
+  "keys": "Appuyez sur une flèche du clavier pour partir",
+  "gold": "Pomme d’or : 3 points, mais elle disparaît vite",
+  "scissors": "Les ciseaux coupent la queue en deux",
+  "goal": "Objectif {n}",
+  "best": "Record {n}",
+  "pause": "Pause",
+  "resume": "Reprendre",
+  "paused": "En pause",
+  "sound": "Son",
+  "up": "Haut",
+  "down": "Bas",
+  "left": "Gauche",
+  "right": "Droite"
+ },
+ "end": {
+  "wall": "Vous avez heurté le mur",
+  "tail": "Vous avez heurté votre queue",
+  "block": "Vous avez heurté un bloc",
+  "full": "Vous avez rempli tout le terrain !",
+  "record": "Nouveau record !",
+  "toGoal": "Plus que {n} pour atteindre {g}.",
+  "score": "Points : {n}",
+  "again": "Rejouer"
+ },
+ "tip": {
+  "wall": "Gardez une case d’écart avec le mur pour pouvoir tourner.",
+  "tail": "Quand vous êtes long, suivez votre queue au lieu d’entrer au milieu.",
+  "block": "Avant de longer un bloc, repérez par où sortir."
+ },
+ "share": {
+  "button": "Partager",
+  "copied": "Copié !",
+  "error": "Le lien n’a pas été copié. Copiez l’adresse du navigateur.",
+  "text": "{n} points au jeu du serpent ! Ferez-vous plus long ?"
+ },
+ "related": {
+  "title": "À essayer ensuite",
+  "animal": "Test de Personnalité Animale",
+  "animalLine": "Trouvez votre animal intérieur",
+  "color": "Test de Sensibilité aux Couleurs",
+  "iq": "Test de QI Rapide",
+  "mines": "Démineur"
+ },
+ "help": {
+  "title": "Comment jouer à Snake et marquer plus de points",
+  "p1": "Dirigez le serpent avec les flèches, WASD, un glissement ou les boutons. Chaque pomme rapporte 1 point, allonge la queue d’une case et accélère un peu le jeu. Sans murs, vous ressortez de l’autre côté. Avec blocs, un nouveau bloc apparaît toutes les quatre pommes.",
+  "p2": "Ne prenez les pommes d’or et les ciseaux que s’ils sont sur votre route. Avec une longue queue, faites des allers-retours depuis un bord et gardez le milieu libre pour tenir plus longtemps."
+ },
+ "ui": {
+  "skip": "Aller au contenu",
+  "theme": "Clair ou sombre",
+  "lang": "Changer de langue",
+  "home": "DopaBrain Accueil"
+ }
 }

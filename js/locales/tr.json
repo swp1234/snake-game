@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Yükleniyor...",
-    "skipLink": "İçeriğe geç"
-  },
-  "menu": {
-    "subtitle": "Klasik Yılan Oyunu",
-    "highScore": "En Yüksek Skor",
-    "startGame": "Oyunu Başlat",
-    "modes": "🎮 Oyun Modları",
-    "stats": "📊 İstatistikler",
-    "hint": "Kontrol için ok tuşları/WASD veya kaydırın",
-    "home": "DopaBrain Ana Sayfa"
-  },
-  "screens": {
-    "back": "← Geri",
-    "modes": "Oyun Modları",
-    "stats": "İstatistikler"
-  },
-  "modes": {
-    "wall": "Duvar Modu",
-    "wallDesc": "Duvarla çarparsanız oyun biter",
-    "infinite": "Sonsuz Mod",
-    "infiniteDesc": "Duvarların içinden geçebilirsiniz"
-  },
-  "game": {
-    "tapToStart": "Başlamak için dokunun!",
-    "back": "DopaBrain Ana Sayfa",
-    "gameOver": "Oyun Bitti",
-    "newBest": "YENİ REKOR!",
-    "resetConfirm": "Tüm kayıtları sıfırlamak istediğinize emin misiniz?",
-    "resetSuccess": "Kayıtlar sıfırlandı!",
-    "moreGames": "Daha fazla oyun",
-    "topScores": "En iyi 5 skor",
-    "clearScores": "Skorları sil"
-  },
-  "related": {
-    "iqTest": "Hızlı IQ Testi",
-    "colorBlindness": "Renk Hassasiyeti Testi"
-  },
-  "hud": {
-    "wallMode": "Duvar Modu",
-    "infiniteMode": "Sonsuz Mod"
-  },
-  "pause": {
-    "title": "Duraklatılmış",
-    "resume": "Devam Et",
-    "quit": "Menu"
-  },
-  "gameover": {
-    "title": "Oyun Bitti 💥",
-    "score": "Skor",
-    "best": "En İyi",
-    "newRecord": "🎉 Yeni Rekor!",
-    "retry": "Tekrar Dene",
-    "share": "📤 Paylaş",
-    "menu": "🏠 Menu"
-  },
-  "stats_detail": {
-    "highScore": "En Yüksek Skor",
-    "gamesPlayed": "Oynanan Oyun",
-    "foodEaten": "Yenen Yiyecek",
-    "survivalTime": "Toplam Süre",
-    "minuteUnit": "dk"
-  },
-  "recommendations": {
-    "title": "Bunu da Dene"
-  },
-  "ranks": {
-    "beginner": "Başlangıç Yılan Antrenörü",
-    "apprentice": "Çırak Yılan Antrenörü",
-    "expert": "Uzman Yılan Antrenörü",
-    "master": "Ustam Yılan Antrenörü",
-    "legend": "Efsane Yılan Ustası",
-    "god": "Yılan Oyunu Tanrısı"
-  },
-  "foods": {
-    "apple": "Elma",
-    "bonus": "Bonus",
-    "diamond": "Elmas"
-  },
-  "powerups": {
-    "slow": "Yavaş",
-    "ghost": "Hayalet",
-    "double": "Çift puan",
-    "shield": "Kalkan"
-  },
-  "error": {
-    "storage": "Gizli modda bazı özellikler sınırlı olabilir.",
-    "data": "Veri yükleme hatası. Lütfen sayfayı yenileyin.",
-    "canvas": "Grafik oluşturma sorunu. Lütfen tekrar deneyin.",
-    "audio": "Ses kullanılamıyor. Devam edebilirsiniz.",
-    "network": "Bağlantınızı kontrol edip tekrar deneyin.",
-    "general": "Bir şeyler ters gitti. Yenileyip tekrar deneyin."
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "Klasik yılan oyununun modern yeniden yapısı. Tarayıcıda ücretsiz, kayıt gerekmez.",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "Yılan nasıl oynanır, puan nasıl artar",
-    "p1": "Ok tuşları, WASD ya da kaydırma ile yön verin. Duvar modunda kenara çarpınca oyun biter. Sonsuz modda karşı taraftan çıkarsınız, ancak 50 puandan sonra engeller belirmeye başlar.",
-    "p2": "Üç saniye içinde yeniden yerseniz kombo oluşur ve her lokma ek puan getirir. Yılan uzadıkça hızlanır; başta ortadaki boş alanı kullanın, yer daralınca kendi kuyruğunuzu izleyin.",
-    "p3": "Yemekten sonra ara sıra güçlendirmeler çıkar: yavaşlatma, hayalet, çift puan ve kalkan. Yolunuzun üstündekileri alın; uzaktakini kovalamak çoğu zaman sıkışmanıza yol açar."
-  }
+ "meta": {
+  "title": "Yılan Oyunu - Ücretsiz Online Snake Oyna | DopaBrain",
+  "description": "Elmaları yiyin, kuyruğunuza çarpmayın ve ne kadar uzayabildiğinizi görün. Üyeliksiz, ücretsiz yılan oyunu."
+ },
+ "app": {
+  "title": "Yılan Oyunu"
+ },
+ "mode": {
+  "pickMode": "Alan seçin",
+  "walls": "Duvarlı",
+  "open": "Duvarsız",
+  "blocks": "Engelli"
+ },
+ "speed": {
+  "pickSpeed": "Hız seçin",
+  "slow": "Yavaş",
+  "normal": "Normal",
+  "fast": "Hızlı"
+ },
+ "play": {
+  "touch": "Başlamak için kaydırın veya bir oka dokunun",
+  "keys": "Başlamak için bir ok tuşuna basın",
+  "gold": "Altın elma: 3 puan, ama çabuk kaybolur",
+  "scissors": "Makas kuyruğu yarıya indirir",
+  "goal": "Hedef {n}",
+  "best": "Rekor {n}",
+  "pause": "Duraklat",
+  "resume": "Devam et",
+  "paused": "Duraklatıldı",
+  "sound": "Ses",
+  "up": "Yukarı",
+  "down": "Aşağı",
+  "left": "Sol",
+  "right": "Sağ"
+ },
+ "end": {
+  "wall": "Duvara çarptınız",
+  "tail": "Kuyruğunuza çarptınız",
+  "block": "Engele çarptınız",
+  "full": "Bütün alanı doldurdunuz!",
+  "record": "Yeni rekor!",
+  "toGoal": "{g} puana yalnızca {n} kaldı.",
+  "score": "{n} puan",
+  "again": "Tekrar oyna"
+ },
+ "tip": {
+  "wall": "Dönecek yer kalsın diye duvarla aranızda bir kare bırakın.",
+  "tail": "Uzadığınızda ortaya dalmak yerine kuyruğunuzu takip edin.",
+  "block": "Engelin yanından geçmeden önce çıkış yönüne bakın."
+ },
+ "share": {
+  "button": "Paylaş",
+  "copied": "Kopyalandı!",
+  "error": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın.",
+  "text": "Yılan Oyunu’nda {n} puan yaptım! Daha çok uzayabilir misiniz?"
+ },
+ "related": {
+  "title": "Sırada bunlar var",
+  "animal": "Hayvan Kişilik Testi",
+  "animalLine": "İç hayvanınızı bulun",
+  "color": "Renk Hassasiyeti Testi",
+  "iq": "Hızlı IQ Testi",
+  "mines": "Mayın Tarlası"
+ },
+ "help": {
+  "title": "Yılan nasıl oynanır, puan nasıl artar",
+  "p1": "Yılanı ok tuşları, WASD, kaydırma veya ekrandaki oklarla yönetin. Her elma 1 puan kazandırır, kuyruğu bir kare uzatır ve oyunu biraz hızlandırır. Duvarsız alanda karşı taraftan çıkarsınız. Engelli alanda her dört elmada bir yeni engel gelir.",
+  "p2": "Altın elma ve makası yalnızca yolunuzun üstündeyse alın. Kuyruk uzayınca kenardan başlayarak gidip gelin ve ortayı boş bırakın; böylece daha uzun dayanırsınız."
+ },
+ "ui": {
+  "skip": "İçeriğe geç",
+  "theme": "Açık veya koyu yap",
+  "lang": "Dili değiştir",
+  "home": "DopaBrain Ana Sayfa"
+ }
 }

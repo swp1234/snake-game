@@ -9,22 +9,22 @@
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
-    <title data-i18n="head.title">Snake Game - Free Online Classic Snake | DopaBrain</title>
+    <title>Snake Game - Free Online Classic Snake | DopaBrain</title>
 
     <!-- SEO -->
-    <meta name="description" data-i18n="head.description" content="Play the classic Snake game reimagined with neon graphics and smooth controls. Free online arcade game with multiple modes. Challenge your high score on DopaBrain!">
-    <meta name="dateModified" content="2026-09-05">
+    <meta name="description" content="Eat apples, dodge your tail and see how long you can get. A free Snake game that starts right away, no sign-up.">
+    <meta name="dateModified" content="2026-12-25">
     <link rel="canonical" href="https://dopabrain.com/snake-game/">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Snake Game - Free Online Classic Snake | DopaBrain">
-    <meta property="og:description" content="Play the classic Snake game reimagined with neon graphics and smooth controls. Multiple modes and high score challenge. Play free!">
+    <meta property="og:description" content="Eat apples, dodge your tail and see how long you can get. A free Snake game that starts right away, no sign-up.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dopabrain.com/snake-game/">
-    <meta property="og:image" content="https://dopabrain.com/snake-game/og-image.jpg">
+    <meta property="og:image" content="https://dopabrain.com/portal/img/og/snake-game.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:type" content="image/png">
     <meta property="og:site_name" content="DopaBrain">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ko_KR">
@@ -32,8 +32,8 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Snake Game - Free Online Classic Snake">
-    <meta name="twitter:description" content="Classic Snake reimagined with neon graphics and smooth controls. Multiple modes. Play free!">
-    <meta name="twitter:image" content="https://dopabrain.com/snake-game/og-image.jpg">
+    <meta name="twitter:description" content="Eat apples, dodge your tail and see how long you can get. A free Snake game that starts right away, no sign-up.">
+    <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/snake-game.png">
     <meta name="twitter:site" content="@dopabrain">
 
     <!-- hreflang for multilingual SEO -->
@@ -47,7 +47,7 @@
         "@type": "SoftwareApplication",
         "name": "Snake Classic",
         "applicationCategory": "GameApplication",
-        "description": "Classic Snake game reimagined with neon graphics. Swipe controls, multiple food types, infinite/wall modes, particle effects, and sound.",
+        "description": "Eat apples, dodge your tail and see how long you can get. A free Snake game that starts right away, no sign-up.",
         "url": "https://dopabrain.com/snake-game/",
         "image": "https://dopabrain.com/snake-game/icon-192.svg",
         "operatingSystem": "All",
@@ -69,7 +69,7 @@
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock"
         },
-        "featureList": "Neon gradients, swipe controls, multiple food types, 4 power-ups, infinite/wall modes, particle effects, sound effects, high score saving, leaderboard, 12 languages",
+        "featureList": "Three boards, three speeds, golden apples, scissors, swipe and keyboard controls, best scores, 12 languages",
         "gamePlatform": "Web Browser"
     }
     </script>
@@ -96,11 +96,8 @@
     <link rel="apple-touch-icon" href="icon-192.svg">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261225">
 
-    <!-- Preload critical scripts -->
-    <link rel="preload" href="js/sound-engine.js" as="script">
-    <link rel="preload" href="js/app.js" as="script">
 
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
@@ -109,230 +106,98 @@
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-<style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
-<body data-ad-serving="suspended-invalid-traffic-2026-09-03">
-    <div class="app-loader" id="app-loader">
-        <div class="loader-content">
-            <div class="loader-emoji">🐍</div>
-            <div class="loader-spinner"></div>
-            <div class="loader-text" data-i18n="app.loading">Loading...</div>
-        </div>
+<body data-snake-contract="2026-12-25" data-ad-serving="suspended-invalid-traffic-2026-09-03">
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to content</a>
+  <div id="app-loader" aria-hidden="true"></div>
+  <header class="sn-bar">
+    <a class="sn-brand" href="/portal/">DopaBrain</a>
+    <button id="soundBtn" class="sn-round" type="button" data-i18n-aria-label="play.sound" aria-label="Sound" aria-pressed="false">🔇</button>
+    <button id="themeToggle" class="sn-round" type="button" data-i18n-aria-label="ui.theme" aria-label="Switch light or dark">🌙</button>
+    <div class="sn-lang">
+      <button id="langBtn" class="sn-round" type="button" data-i18n-aria-label="ui.lang" aria-label="Change language" aria-expanded="false" aria-controls="langMenu">🌐</button>
+      <div id="langMenu" class="sn-menu" hidden>
+        <button type="button" data-lang="ko">한국어</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="hi">हिन्दी</button>
+        <button type="button" data-lang="ru">Русский</button>
+        <button type="button" data-lang="ja">日本語</button>
+        <button type="button" data-lang="es">Español</button>
+        <button type="button" data-lang="pt">Português</button>
+        <button type="button" data-lang="id">Indonesia</button>
+        <button type="button" data-lang="tr">Türkçe</button>
+        <button type="button" data-lang="de">Deutsch</button>
+        <button type="button" data-lang="fr">Français</button>
+      </div>
     </div>
-    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to content</a>
+  </header>
 
-    <!-- Background Grid -->
-    <div class="bg-grid" id="bg-grid"></div>
-
-    <!-- Sound Toggle -->
-    <button class="sound-toggle" id="sound-toggle" onclick="if(window.sfx)window.sfx.init();const enabled=window.sfx?window.sfx.toggle():false;this.textContent=enabled?'🔊':'🔇';" title="Toggle Sound">🔊</button>
-
-    <!-- Theme Toggle -->
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
-
-    <!-- Language Selector -->
-    <div class="language-selector">
-        <button class="lang-btn" id="langBtn" title="Change Language">🌐</button>
-        <div class="lang-menu hidden" id="langMenu"></div>
+  <main id="main-content" class="sn-main" tabindex="-1">
+    <h1 data-i18n="app.title">Snake Game</h1>
+    <div id="modes" class="sn-tabs" role="group" data-i18n-aria-label="mode.pickMode" aria-label="Choose a board">
+      <button type="button" data-mode="walls" data-i18n="mode.walls">Walls</button>
+      <button type="button" data-mode="open" data-i18n="mode.open">No walls</button>
+      <button type="button" data-mode="blocks" data-i18n="mode.blocks">Blocks</button>
     </div>
-
-    <div class="game-wrapper" id="main-content">
-        <!-- === MENU SCREEN === -->
-        <div class="screen menu-screen active" id="menu-screen">
-            <div class="menu-content">
-                <div class="game-logo">
-                    <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/snake-game.svg" alt="" width="240" height="180"></div>
-                    <h1 data-i18n="head.name">Snake Classic</h1>
-                    <p class="logo-sub" data-i18n="menu.subtitle">Classic Snake Game</p>
-                </div>
-
-                <div class="high-score-display" id="menu-highscore">
-                    <span class="hs-label" data-i18n="menu.highScore">High Score</span>
-                    <span class="hs-value" id="hs-value">0</span>
-                </div>
-
-                <div class="menu-buttons">
-                    <button class="btn-primary btn-start" id="btn-start">
-                        <span data-i18n="menu.startGame">Start Game</span>
-                        <span class="btn-icon">▶</span>
-                    </button>
-                    <button class="btn-secondary btn-modes" id="btn-modes">
-                        <span data-i18n="menu.modes">🎮 Game Modes</span>
-                    </button>
-                    <button class="btn-secondary btn-stats" id="btn-stats">
-                        <span data-i18n="menu.stats">📊 Statistics</span>
-                    </button>
-                </div>
-
-                <p class="menu-hint" data-i18n="menu.hint">Use arrow keys/WASD or swipe to control</p>
-
-                <a href="https://dopabrain.com/portal/" class="home-link">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="m15 18-6-6 6-6"></path></svg> <span data-i18n="menu.home">DopaBrain Home</span>
-                </a>
-                <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">How to play Snake and score higher</h2><p data-i18n="help.p1">Steer with the arrow keys, WASD or a swipe. In Wall Mode the run ends when you hit an edge. In Infinite Mode you come out on the other side, but obstacles start to appear once you reach 50 points.</p><p data-i18n="help.p2">Eat again within three seconds to build a combo, which adds bonus points to every bite. The snake speeds up as it grows, so use the open middle early and follow your own tail when space gets tight.</p><p data-i18n="help.p3">Power-ups appear at random after a bite: Slow, Ghost, Double Points and Shield. Save a detour for the ones close to your path; chasing a far one is a common way to get trapped.</p></section>
-            </div>
+    <div class="sn-hud">
+      <span class="sn-score"><span class="sn-apple" aria-hidden="true"></span><b id="hud-score">0</b></span>
+      <div class="sn-goal"><span id="goal"></span><span id="bestScore"></span><i><i id="goalBar"></i></i></div>
+      <button id="btn-pause" class="sn-round" type="button" disabled>❚❚</button>
+    </div>
+    <div id="stage" class="sn-stage" tabindex="-1">
+      <canvas id="game-canvas" role="img" data-i18n-aria-label="app.title" aria-label="Snake Game"></canvas>
+      <div id="ready" class="sn-card">
+        <div id="startText" class="sn-start"></div>
+        <div id="speeds" class="sn-tabs" role="group" data-i18n-aria-label="speed.pickSpeed" aria-label="Choose a speed">
+          <button type="button" data-speed="slow" data-i18n="speed.slow">Slow</button>
+          <button type="button" data-speed="normal" data-i18n="speed.normal">Normal</button>
+          <button type="button" data-speed="fast" data-i18n="speed.fast">Fast</button>
         </div>
-
-        <!-- === MODE SELECTION === -->
-        <div class="screen mode-screen hidden" id="mode-screen">
-            <div class="mode-header">
-                <button class="btn-back" id="btn-mode-back" data-i18n="screens.back">← Back</button>
-                <h2 data-i18n="screens.modes">Game Modes</h2>
-            </div>
-            <div class="mode-grid">
-                <button class="mode-card" id="mode-wall" data-mode="wall">
-                    <span class="mode-icon">🧱</span>
-                    <span class="mode-name" data-i18n="modes.wall">Wall Mode</span>
-                    <span class="mode-desc" data-i18n="modes.wallDesc">Game Over if you hit the wall</span>
-                </button>
-                <button class="mode-card" id="mode-infinite" data-mode="infinite">
-                    <span class="mode-icon">∞</span>
-                    <span class="mode-name" data-i18n="modes.infinite">Infinite Mode</span>
-                    <span class="mode-desc" data-i18n="modes.infiniteDesc">You can pass through walls</span>
-                </button>
-            </div>
-        </div>
-
-        <!-- === GAME SCREEN === -->
-        <div class="screen game-screen hidden" id="game-screen">
-            <div class="game-hud">
-                <div class="hud-left">
-                    <div class="hud-score" id="hud-score">0</div>
-                    <div class="hud-mode" id="hud-mode">WALL</div>
-                </div>
-                <div class="powerup-hud" id="powerup-hud"></div>
-                <button class="hud-pause" id="btn-pause" aria-label="pause" data-i18n-attr="pause.title">⏸</button>
-            </div>
-            <canvas id="game-canvas"></canvas>
-            <div class="tap-hint" id="tap-hint" data-i18n="game.tapToStart">Tap to Start!</div>
-
-            <!-- Direction Control Buttons for Mobile/Mouse -->
-            <div class="direction-controls" id="direction-controls">
-                <button class="dir-btn dir-up" id="dir-up" aria-label="up">▲</button>
-                <div class="dir-horizontal">
-                    <button class="dir-btn dir-left" id="dir-left" aria-label="left">◀</button>
-                    <button class="dir-btn dir-down" id="dir-down" aria-label="down">▼</button>
-                    <button class="dir-btn dir-right" id="dir-right" aria-label="right">▶</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- === PAUSE OVERLAY === -->
-        <div class="overlay pause-overlay hidden" id="pause-overlay">
-            <div class="overlay-card">
-                <h2 data-i18n="pause.title">Paused</h2>
-                <div class="pause-buttons">
-                    <button class="btn-primary" id="btn-resume" data-i18n="pause.resume">Resume</button>
-                    <button class="btn-secondary" id="btn-quit" data-i18n="pause.quit">Menu</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- === GAMEOVER SCREEN === -->
-        <div class="screen gameover-screen hidden" id="gameover-screen">
-            <div class="gameover-card">
-                <h2 class="go-title" data-i18n="gameover.title">Game Over 💥</h2>
-
-                <div class="go-scores">
-                    <div class="go-score-main">
-                        <span class="go-label" data-i18n="gameover.score">Score</span>
-                        <span class="go-value" id="go-score">0</span>
-                    </div>
-                    <div class="go-score-best">
-                        <span class="go-label" data-i18n="gameover.best">Best</span>
-                        <span class="go-value" id="go-best">0</span>
-                    </div>
-                </div>
-
-                <div class="go-rank" id="go-rank">
-                    <span class="rank-icon">🌱</span>
-                    <span class="rank-title">Beginner Snake Tamer</span>
-                </div>
-
-                <div class="go-new-record hidden" id="go-new-record" data-i18n="gameover.newRecord">🎉 New Record!</div>
-
-                <div class="go-buttons">
-                    <button class="btn-primary btn-retry" id="btn-retry">
-                        <span data-i18n="gameover.retry">Try Again</span>
-                    </button>
-                    <div class="go-sub-buttons">
-                        <button class="btn-share" id="btn-share" data-i18n="gameover.share">📤 Share</button>
-                        <button class="btn-menu" id="btn-menu" data-i18n="gameover.menu">🏠 Menu</button>
-                    </div>
-                <div class="related-tests">
-                    <h3 data-i18n="game.moreGames">More Games</h3>
-                    <div class="related-grid">
-                        <a href="/iq-test/" class="related-card"><span class="related-name" data-i18n="related.iqTest">Quick IQ Test</span></a>
-                        <a href="/color-blindness/" class="related-card"><span class="related-name" data-i18n="related.colorBlindness">Color Sensitivity Test</span></a>
-                    </div>
-                </div>
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- === STATS SCREEN === -->
-        <div class="screen stats-screen hidden" id="stats-screen">
-            <div class="stats-header">
-                <button class="btn-back" id="btn-stats-back" data-i18n="screens.back">← Back</button>
-                <h2 data-i18n="screens.stats">Statistics</h2>
-            </div>
-            <div class="stats-content" id="stats-content"></div>
-        </div>
-
+        <ul class="sn-items">
+          <li><span class="sn-apple gold" aria-hidden="true"></span><span data-i18n="play.gold">Golden apple: 3 points, but it won’t stay long</span></li>
+          <li><span class="sn-cut" aria-hidden="true">✂️</span><span data-i18n="play.scissors">Scissors cut your tail in half</span></li>
+        </ul>
+      </div>
+      <div id="paused" class="sn-card" hidden>
+        <div class="sn-start" data-i18n="play.paused">Paused</div>
+        <button id="btn-resume" class="sn-btn" type="button" data-i18n="play.resume">Resume</button>
+      </div>
+      <section id="result" class="sn-card" aria-live="polite" hidden>
+        <h2 id="resultTitle"></h2>
+        <div id="resultScore" class="sn-big"></div>
+        <p id="resultNote"></p>
+        <p id="resultTip" class="sn-tip"></p>
+        <button id="btn-retry" class="sn-btn" type="button" data-i18n="end.again">Play again</button>
+        <button id="sendBtn" class="sn-btn soft" type="button" data-i18n="share.button">Share</button>
+        <p id="share-status" role="status"></p>
+      </section>
+    </div>
+    <div id="pad" class="sn-pad">
+      <button type="button" data-way="left" data-i18n-aria-label="play.left" aria-label="Left">◀</button>
+      <button type="button" data-way="up" data-i18n-aria-label="play.up" aria-label="Up">▲</button>
+      <button type="button" data-way="down" data-i18n-aria-label="play.down" aria-label="Down">▼</button>
+      <button type="button" data-way="right" data-i18n-aria-label="play.right" aria-label="Right">▶</button>
     </div>
 
-    <!-- Footer with Home Link -->
-    <footer class="game-footer">
-        <a href="https://dopabrain.com/portal/" class="back-link" aria-label="Go back to DopaBrain home">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg> <span data-i18n="game.back">DopaBrain Home</span>
-        </a>
-    </footer>
+    <nav id="after" class="sn-next" aria-labelledby="next-title" hidden>
+      <h2 id="next-title" data-i18n="related.title">Try one of these next</h2>
+      <a href="/animal-personality/" class="related-card sn-first"><img src="/portal/img/domains/persona/animal-personality.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="related.animal">Animal Personality Test</strong><span data-i18n="related.animalLine">Find your inner animal</span></span></a>
+      <div class="sn-grid">
+        <a href="/color-blindness/" class="related-card"><img src="/portal/img/domains/brain/color-blindness.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.color">Color Sensitivity Test</strong></a>
+        <a href="/iq-test/" class="related-card"><img src="/portal/img/domains/brain/iq-test.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.iq">Quick IQ Test</strong></a>
+        <a href="/minesweeper/" class="related-card"><img src="/portal/img/domains/brain/minesweeper.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.mines">Minesweeper</strong></a>
+      </div>
+    </nav>
 
-    <script src="js/storage-manager.js" defer></script>
-    <script src="js/leaderboard-manager.js" defer></script>
-    <script src="js/i18n.js" defer></script>
-    <script src="js/sound-engine.js" defer></script>
-    <script src="/portal/js/haptic.js" defer></script>
-    <script src="js/app.js" defer></script>
-
-    <script>
-        // Register Service Worker
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('sw.js').then((registration) => {
-                    console.log('Service Worker registered:', registration);
-                }).catch((error) => {
-                    console.warn('Service Worker registration failed:', error);
-                });
-            });
-        }
-    </script>
-
-    <style>
-        .sound-toggle {
-            position: fixed;
-            top: 12px;
-            right: 100px;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.1);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255,255,255,0.2);
-            color: #fff;
-            font-size: 20px;
-            cursor: pointer;
-            z-index: 1000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.2s;
-        }
-        .sound-toggle:hover { background: rgba(255,255,255,0.2); }
-        .sound-toggle:active { transform: scale(0.95); }
-    </style>
-<script src="/portal/js/app-head.js" defer></script>
+    <section class="sn-about" aria-labelledby="help-title">
+      <h2 id="help-title" data-i18n="help.title">How to play Snake and score higher</h2>
+      <p data-i18n="help.p1">Steer with the arrow keys, WASD, a swipe or the arrow buttons. Each apple is worth 1 point, adds a square to your tail and speeds things up a little. With no walls you come out on the other side. On the Blocks board, a new block appears after every four apples.</p>
+      <p data-i18n="help.p2">Take golden apples and scissors only when they’re on your way. Once your tail is long, sweep back and forth from one edge and keep the middle clear to last longer.</p>
+    </section>
+  </main>
+  <footer class="sn-foot"><a href="/portal/" data-i18n="ui.home">DopaBrain Home</a></footer>
+  <script src="js/i18n.js?v=20261225"></script>
+  <script src="js/app.js?v=20261225"></script>
 </body>
 </html>

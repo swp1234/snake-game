@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Loading...",
-    "skipLink": "Skip to content"
-  },
-  "menu": {
-    "subtitle": "Classic Snake Game",
-    "highScore": "High Score",
-    "startGame": "Start Game",
-    "modes": "🎮 Game Modes",
-    "stats": "📊 Statistics",
-    "hint": "Use arrow keys/WASD or swipe to control",
-    "home": "DopaBrain Home"
-  },
-  "screens": {
-    "back": "← Back",
-    "modes": "Game Modes",
-    "stats": "Statistics"
-  },
-  "modes": {
-    "wall": "Wall Mode",
-    "wallDesc": "Game Over if you hit the wall",
-    "infinite": "Infinite Mode",
-    "infiniteDesc": "You can pass through walls"
-  },
-  "game": {
-    "tapToStart": "Tap to Start!",
-    "back": "DopaBrain Home",
-    "gameOver": "Game Over",
-    "newBest": "NEW BEST!",
-    "resetConfirm": "Are you sure you want to reset all records?",
-    "resetSuccess": "Records reset!",
-    "moreGames": "More Games",
-    "topScores": "Top 5 scores",
-    "clearScores": "Clear scores"
-  },
-  "related": {
-    "iqTest": "Quick IQ Test",
-    "colorBlindness": "Color Sensitivity Test"
-  },
-  "hud": {
-    "wallMode": "Wall Mode",
-    "infiniteMode": "Infinite Mode"
-  },
-  "pause": {
-    "title": "Paused",
-    "resume": "Resume",
-    "quit": "Menu"
-  },
-  "gameover": {
-    "title": "Game Over 💥",
-    "score": "Score",
-    "best": "Best",
-    "newRecord": "🎉 New Record!",
-    "retry": "Try Again",
-    "share": "📤 Share",
-    "menu": "🏠 Menu"
-  },
-  "stats_detail": {
-    "highScore": "High Score",
-    "gamesPlayed": "Games Played",
-    "foodEaten": "Food Eaten",
-    "survivalTime": "Total Survival",
-    "minuteUnit": "min"
-  },
-  "recommendations": {
-    "title": "Try These Too"
-  },
-  "ranks": {
-    "beginner": "Beginner Snake Trainer",
-    "apprentice": "Apprentice Snake Trainer",
-    "expert": "Expert Snake Trainer",
-    "master": "Master Snake Trainer",
-    "legend": "Legend Snake Master",
-    "god": "Snake Game God"
-  },
-  "foods": {
-    "apple": "Apple",
-    "bonus": "Bonus",
-    "diamond": "Diamond"
-  },
-  "powerups": {
-    "slow": "Slow",
-    "ghost": "Ghost",
-    "double": "Double Points",
-    "shield": "Shield"
-  },
-  "error": {
-    "storage": "Some features may be limited in private mode. You can continue.",
-    "data": "Data loading error. Please refresh the page.",
-    "canvas": "Graphics rendering issue. Please try again.",
-    "audio": "Audio unavailable. You can still continue.",
-    "network": "Please check your connection and try again.",
-    "general": "Something went wrong. Please refresh or try again."
-  },
-  "head": {
-    "title": "Snake Game - Free Online Classic Snake | DopaBrain",
-    "description": "Play the classic Snake game reimagined with neon graphics and smooth controls. Free online arcade game with multiple modes. Challenge your high score on DopaBrain!",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "How to play Snake and score higher",
-    "p1": "Steer with the arrow keys, WASD or a swipe. In Wall Mode the run ends when you hit an edge. In Infinite Mode you come out on the other side, but obstacles start to appear once you reach 50 points.",
-    "p2": "Eat again within three seconds to build a combo, which adds bonus points to every bite. The snake speeds up as it grows, so use the open middle early and follow your own tail when space gets tight.",
-    "p3": "Power-ups appear at random after a bite: Slow, Ghost, Double Points and Shield. Save a detour for the ones close to your path; chasing a far one is a common way to get trapped."
-  }
+ "meta": {
+  "title": "Snake Game - Free Online Classic Snake | DopaBrain",
+  "description": "Eat apples, dodge your tail and see how long you can get. A free Snake game that starts right away, no sign-up."
+ },
+ "app": {
+  "title": "Snake Game"
+ },
+ "mode": {
+  "pickMode": "Choose a board",
+  "walls": "Walls",
+  "open": "No walls",
+  "blocks": "Blocks"
+ },
+ "speed": {
+  "pickSpeed": "Choose a speed",
+  "slow": "Slow",
+  "normal": "Normal",
+  "fast": "Fast"
+ },
+ "play": {
+  "touch": "Swipe or tap an arrow to start",
+  "keys": "Press an arrow key to start",
+  "gold": "Golden apple: 3 points, but it won’t stay long",
+  "scissors": "Scissors cut your tail in half",
+  "goal": "Goal {n}",
+  "best": "Best {n}",
+  "pause": "Pause",
+  "resume": "Resume",
+  "paused": "Paused",
+  "sound": "Sound",
+  "up": "Up",
+  "down": "Down",
+  "left": "Left",
+  "right": "Right"
+ },
+ "end": {
+  "wall": "You hit the wall",
+  "tail": "You hit your tail",
+  "block": "You hit a block",
+  "full": "You filled the whole board!",
+  "record": "New best score!",
+  "toGoal": "Just {n} more to reach {g}.",
+  "score": "Score {n}",
+  "again": "Play again"
+ },
+ "tip": {
+  "wall": "Keep one square away from the wall so you have room to turn.",
+  "tail": "Once you’re long, follow your tail instead of diving into the middle.",
+  "block": "Look for your way out before you pass a block."
+ },
+ "share": {
+  "button": "Share",
+  "copied": "Copied!",
+  "error": "The link was not copied. Copy the address from your browser.",
+  "text": "I scored {n} in Snake! Can you grow longer?"
+ },
+ "related": {
+  "title": "Try one of these next",
+  "animal": "Animal Personality Test",
+  "animalLine": "Find your inner animal",
+  "color": "Color Sensitivity Test",
+  "iq": "Quick IQ Test",
+  "mines": "Minesweeper"
+ },
+ "help": {
+  "title": "How to play Snake and score higher",
+  "p1": "Steer with the arrow keys, WASD, a swipe or the arrow buttons. Each apple is worth 1 point, adds a square to your tail and speeds things up a little. With no walls you come out on the other side. On the Blocks board, a new block appears after every four apples.",
+  "p2": "Take golden apples and scissors only when they’re on your way. Once your tail is long, sweep back and forth from one edge and keep the middle clear to last longer."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "theme": "Switch light or dark",
+  "lang": "Change language",
+  "home": "DopaBrain Home"
+ }
 }

@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Cargando...",
-    "skipLink": "Ir al contenido"
-  },
-  "menu": {
-    "subtitle": "Juego Clásico de la Serpiente",
-    "highScore": "Puntuación más alta",
-    "startGame": "Comenzar juego",
-    "modes": "🎮 Modos de juego",
-    "stats": "📊 Estadísticas",
-    "hint": "Usa flechas/WASD o desliza para controlar",
-    "home": "Inicio de DopaBrain"
-  },
-  "screens": {
-    "back": "← Atrás",
-    "modes": "Modos de juego",
-    "stats": "Estadísticas"
-  },
-  "modes": {
-    "wall": "Modo de pared",
-    "wallDesc": "Fin del juego si chocas con la pared",
-    "infinite": "Modo infinito",
-    "infiniteDesc": "Puedes pasar a través de las paredes"
-  },
-  "game": {
-    "tapToStart": "¡Toca para comenzar!",
-    "back": "Inicio de DopaBrain",
-    "gameOver": "Fin del juego",
-    "newBest": "¡NUEVO RÉCORD!",
-    "resetConfirm": "¿Seguro que quieres reiniciar todos los récords?",
-    "resetSuccess": "¡Récords reiniciados!",
-    "moreGames": "Más juegos",
-    "topScores": "5 mejores puntuaciones",
-    "clearScores": "Borrar puntuaciones"
-  },
-  "related": {
-    "iqTest": "Prueba de IQ Rápida",
-    "colorBlindness": "Test de Sensibilidad al Color"
-  },
-  "hud": {
-    "wallMode": "Modo Pared",
-    "infiniteMode": "Modo Infinito"
-  },
-  "pause": {
-    "title": "Pausa",
-    "resume": "Reanudar",
-    "quit": "Menú"
-  },
-  "gameover": {
-    "title": "Fin del juego 💥",
-    "score": "Puntuación",
-    "best": "Mejor",
-    "newRecord": "🎉 ¡Nuevo récord!",
-    "retry": "Intentar de nuevo",
-    "share": "📤 Compartir",
-    "menu": "🏠 Menú"
-  },
-  "stats_detail": {
-    "highScore": "Puntuación máxima",
-    "gamesPlayed": "Partidas jugadas",
-    "foodEaten": "Comida comida",
-    "survivalTime": "Tiempo total",
-    "minuteUnit": "min"
-  },
-  "recommendations": {
-    "title": "Intenta estas también"
-  },
-  "ranks": {
-    "beginner": "Principiante Entrenador de Serpientes",
-    "apprentice": "Aprendiz Entrenador de Serpientes",
-    "expert": "Experto Entrenador de Serpientes",
-    "master": "Maestro Entrenador de Serpientes",
-    "legend": "Legendario Maestro de Serpientes",
-    "god": "Dios del Juego de Serpientes"
-  },
-  "foods": {
-    "apple": "Manzana",
-    "bonus": "Bonificación",
-    "diamond": "Diamante"
-  },
-  "powerups": {
-    "slow": "Lento",
-    "ghost": "Fantasma",
-    "double": "Puntos dobles",
-    "shield": "Escudo"
-  },
-  "error": {
-    "storage": "Algunas funciones pueden estar limitadas en modo privado.",
-    "data": "Error al cargar datos. Actualice la página.",
-    "canvas": "Problema de renderizado. Inténtelo de nuevo.",
-    "audio": "Audio no disponible. Puede continuar.",
-    "network": "Verifique su conexión e inténtelo de nuevo.",
-    "general": "Algo salió mal. Actualice o inténtelo de nuevo."
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "Juego de serpiente clásico remasterizado. Gratis en tu navegador y sin registro.",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "Cómo jugar a Snake y sumar más puntos",
-    "p1": "Muévete con las flechas, WASD o deslizando el dedo. En el modo con paredes la partida termina al tocar un borde. En el modo infinito sales por el otro lado, pero a partir de 50 puntos aparecen obstáculos.",
-    "p2": "Come otra vez en menos de tres segundos para encadenar un combo que suma puntos extra en cada bocado. La serpiente acelera al crecer: usa el centro al principio y sigue tu propia cola cuando falte espacio.",
-    "p3": "Tras comer pueden aparecer potenciadores: lento, fantasma, puntos dobles y escudo. Recoge los que estén de camino; perseguir uno lejano suele dejarte atrapado."
-  }
+ "meta": {
+  "title": "Juego de la serpiente - Snake gratis online | DopaBrain",
+  "description": "Come manzanas, esquiva tu cola y descubre cuánto puedes crecer. Juego Snake gratis, sin registro."
+ },
+ "app": {
+  "title": "Juego de la serpiente"
+ },
+ "mode": {
+  "pickMode": "Elegir tablero",
+  "walls": "Con paredes",
+  "open": "Sin paredes",
+  "blocks": "Con bloques"
+ },
+ "speed": {
+  "pickSpeed": "Elegir velocidad",
+  "slow": "Lento",
+  "normal": "Normal",
+  "fast": "Rápido"
+ },
+ "play": {
+  "touch": "Desliza o toca una flecha para empezar",
+  "keys": "Pulsa una flecha del teclado para empezar",
+  "gold": "Manzana dorada: 3 puntos, pero dura poco",
+  "scissors": "Las tijeras cortan la cola por la mitad",
+  "goal": "Meta {n}",
+  "best": "Récord {n}",
+  "pause": "Pausar",
+  "resume": "Continuar",
+  "paused": "En pausa",
+  "sound": "Sonido",
+  "up": "Arriba",
+  "down": "Abajo",
+  "left": "Izquierda",
+  "right": "Derecha"
+ },
+ "end": {
+  "wall": "Has chocado con la pared",
+  "tail": "Has chocado con tu cola",
+  "block": "Has chocado con un bloque",
+  "full": "¡Has llenado todo el tablero!",
+  "record": "¡Nuevo récord!",
+  "toGoal": "Solo {n} más para llegar a {g}.",
+  "score": "Puntos: {n}",
+  "again": "Jugar otra vez"
+ },
+ "tip": {
+  "wall": "Deja una casilla libre junto a la pared para poder girar.",
+  "tail": "Cuando seas larga, sigue tu cola en vez de meterte en el centro.",
+  "block": "Antes de pasar junto a un bloque, mira por dónde vas a salir."
+ },
+ "share": {
+  "button": "Compartir",
+  "copied": "¡Copiado!",
+  "error": "No se copió el enlace. Copia la dirección del navegador.",
+  "text": "¡{n} puntos en el juego de la serpiente! ¿Puedes crecer más?"
+ },
+ "related": {
+  "title": "Prueba esto después",
+  "animal": "Test de Personalidad Animal",
+  "animalLine": "Encuentra tu animal interior",
+  "color": "Test de Sensibilidad al Color",
+  "iq": "Prueba de IQ Rápida",
+  "mines": "Buscaminas"
+ },
+ "help": {
+  "title": "Cómo jugar a Snake y sumar más puntos",
+  "p1": "Mueve la serpiente con las flechas, WASD, deslizando o con los botones. Cada manzana da 1 punto, alarga la cola una casilla y acelera un poco el juego. Sin paredes, sales por el lado contrario. Con bloques, aparece uno nuevo cada cuatro manzanas.",
+  "p2": "Ve a por las manzanas doradas y las tijeras solo si te quedan de paso. Con la cola larga, avanza de ida y vuelta desde un borde y deja libre el centro para durar más."
+ },
+ "ui": {
+  "skip": "Saltar al contenido",
+  "theme": "Cambiar entre claro y oscuro",
+  "lang": "Cambiar idioma",
+  "home": "DopaBrain Inicio"
+ }
 }

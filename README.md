@@ -1,22 +1,22 @@
-# Snake Classic
+# Snake Game
 
-A two-mode canvas Snake game with keyboard, swipe and on-screen controls in 12 languages.
+Snake on a 15 by 15 plate, with three boards (walls, no walls, blocks), three speeds, golden apples and scissors that halve the tail. The first swipe, arrow button or arrow key starts the run. 12 languages.
+
+- `js/app.js` holds the rules, the drawing and the buttons. Everything counts in steps, so a pause never eats into the time of a golden apple. A crash waits one extra beat for a late turn.
+- Best scores stay in this browser (`snake_v2`).
 
 ## Measurement
 
-Private exact-once stages are:
+`snake_view` → `snake_start` → `snake_progress` → `snake_complete`, each once per page load.
 
-`snake_view` → `snake_start` → `snake_progress` → `snake_complete`
-
-- Opening menus, selecting a mode, retrying and resetting do not count as a start.
-- Start requires activating the board; progress requires the first completed grid movement.
-- Completion requires game over.
-- Successful sharing and related-card selection emit `snake_share` and `snake_related_click` without score, rank, mode, duration, food, direction, language or URL.
+- Choosing a board or a speed and playing again do not count as a start.
+- Start requires a first direction; progress requires the first completed movement; completion requires game over.
+- `snake_share` and `snake_related_click` carry no score, board, speed, language or URL.
 
 ## Advertising
 
-Ad serving is suspended for the invalid-traffic restriction that began on 2026-09-03. No loader, manual unit, interstitial, rewarded revive or simulated ad surface remains.
+Ad serving is suspended for the invalid-traffic restriction that began on 2026-09-03. No ad code of any kind is on the page.
 
 ## Verification
 
-Run `npm run verify:snake-suspension` from the portfolio root.
+Run `npm run verify:snake-suspension` and `npm run verify:apps -- snake-game --all-langs` from the portfolio root.

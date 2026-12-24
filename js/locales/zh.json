@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "加载中...",
-    "skipLink": "跳到内容"
-  },
-  "menu": {
-    "subtitle": "经典贪食蛇游戏",
-    "highScore": "最高分数",
-    "startGame": "开始游戏",
-    "modes": "🎮 游戏模式",
-    "stats": "📊 统计",
-    "hint": "使用方向键/WASD或滑动来控制",
-    "home": "DopaBrain 主页"
-  },
-  "screens": {
-    "back": "← 返回",
-    "modes": "游戏模式",
-    "stats": "统计"
-  },
-  "modes": {
-    "wall": "墙壁模式",
-    "wallDesc": "撞到墙壁游戏结束",
-    "infinite": "无限模式",
-    "infiniteDesc": "可以穿过墙壁"
-  },
-  "game": {
-    "tapToStart": "点击开始！",
-    "back": "DopaBrain 主页",
-    "gameOver": "游戏结束",
-    "newBest": "新纪录！",
-    "resetConfirm": "确定要重置所有记录吗？",
-    "resetSuccess": "记录已重置！",
-    "moreGames": "更多游戏",
-    "topScores": "最高分前五名",
-    "clearScores": "清除记录"
-  },
-  "related": {
-    "iqTest": "快速智商测试",
-    "colorBlindness": "色觉测试"
-  },
-  "hud": {
-    "wallMode": "墙壁模式",
-    "infiniteMode": "无限模式"
-  },
-  "pause": {
-    "title": "暂停",
-    "resume": "继续",
-    "quit": "菜单"
-  },
-  "gameover": {
-    "title": "游戏结束 💥",
-    "score": "分数",
-    "best": "最高",
-    "newRecord": "🎉 新纪录！",
-    "retry": "重试",
-    "share": "📤 分享",
-    "menu": "🏠 菜单"
-  },
-  "stats_detail": {
-    "highScore": "最高分",
-    "gamesPlayed": "游戏次数",
-    "foodEaten": "吃掉食物",
-    "survivalTime": "总生存时间",
-    "minuteUnit": "分钟"
-  },
-  "recommendations": {
-    "title": "也试试这些"
-  },
-  "ranks": {
-    "beginner": "初级蛇训练员",
-    "apprentice": "学徒蛇训练员",
-    "expert": "专家蛇训练员",
-    "master": "大师蛇训练员",
-    "legend": "传奇蛇大师",
-    "god": "蛇游戏之神"
-  },
-  "foods": {
-    "apple": "苹果",
-    "bonus": "奖励",
-    "diamond": "钻石"
-  },
-  "powerups": {
-    "slow": "减速",
-    "ghost": "幽灵",
-    "double": "双倍积分",
-    "shield": "护盾"
-  },
-  "error": {
-    "storage": "隐私模式下部分功能可能受限。",
-    "data": "数据加载错误，请刷新页面。",
-    "canvas": "图形渲染问题，请重试。",
-    "audio": "音频不可用，可继续使用。",
-    "network": "请检查网络连接后重试。",
-    "general": "出现问题，请刷新或重试。"
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "经典贪吃蛇游戏现代重制版。 无需注册，在浏览器中免费使用。",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "贪吃蛇玩法与得分技巧",
-    "p1": "用方向键、WASD 或滑动屏幕控制方向。围墙模式下撞到边缘就结束；无限模式可以从另一侧穿出，但达到 50 分后会开始出现障碍物。",
-    "p2": "三秒内连续吃到食物会形成连击，每一口都有额外加分。蛇越长速度越快，前期多利用中间的空地，空间变窄时可以跟着自己的尾巴走。",
-    "p3": "吃到食物后会随机出现道具：减速、幽灵、双倍得分和护盾。顺路时再去拿，为了远处的道具绕路很容易把自己困住。"
-  }
+ "meta": {
+  "title": "贪吃蛇 - 免费在线玩经典小游戏 | DopaBrain",
+  "description": "吃苹果、躲开尾巴，看看你能变多长。免费贪吃蛇，无需注册，打开就能玩。"
+ },
+ "app": {
+  "title": "贪吃蛇"
+ },
+ "mode": {
+  "pickMode": "选择场地",
+  "walls": "有墙",
+  "open": "无墙",
+  "blocks": "障碍物"
+ },
+ "speed": {
+  "pickSpeed": "选择速度",
+  "slow": "慢",
+  "normal": "普通",
+  "fast": "快"
+ },
+ "play": {
+  "touch": "滑动或点箭头开始",
+  "keys": "按方向键开始",
+  "gold": "金苹果3分，很快会消失",
+  "scissors": "剪刀会把尾巴剪掉一半",
+  "goal": "目标 {n}",
+  "best": "最高 {n}",
+  "pause": "暂停",
+  "resume": "继续",
+  "paused": "已暂停",
+  "sound": "声音",
+  "up": "上",
+  "down": "下",
+  "left": "左",
+  "right": "右"
+ },
+ "end": {
+  "wall": "撞到墙了",
+  "tail": "撞到尾巴了",
+  "block": "撞到障碍物了",
+  "full": "整个场地都填满了！",
+  "record": "新的最高分！",
+  "toGoal": "再得{n}分就到{g}分了。",
+  "score": "{n}分",
+  "again": "再玩一次"
+ },
+ "tip": {
+  "wall": "沿墙走时留出一格，才有地方转弯。",
+  "tail": "变长以后别往中间冲，试着跟着自己的尾巴走。",
+  "block": "经过障碍物之前，先看好从哪边出去。"
+ },
+ "share": {
+  "button": "分享",
+  "copied": "已复制！",
+  "error": "未能复制链接，请从浏览器地址栏复制。",
+  "text": "我在贪吃蛇里得了{n}分！你能变得更长吗？"
+ },
+ "related": {
+  "title": "接下来玩这些",
+  "animal": "内心动物测试",
+  "animalLine": "找到你的内在动物",
+  "color": "色觉测试",
+  "iq": "快速智商测试",
+  "mines": "扫雷"
+ },
+ "help": {
+  "title": "贪吃蛇玩法与得分技巧",
+  "p1": "用方向键、WASD、滑动屏幕或箭头按钮控制蛇。每吃一个苹果得1分，身体变长一格，速度也会稍微加快。无墙场地里会从另一侧出来，障碍物场地里每吃四个苹果就多一个障碍物。",
+  "p2": "金苹果和剪刀只在顺路时去拿。尾巴变长以后，从一边开始来回移动，把中间空出来，就能坚持更久。"
+ },
+ "ui": {
+  "skip": "跳到内容",
+  "theme": "切换明暗",
+  "lang": "更改语言",
+  "home": "DopaBrain 首页"
+ }
 }

@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Carregando...",
-    "skipLink": "Ir para o conteúdo"
-  },
-  "menu": {
-    "subtitle": "Jogo Clássico da Cobra",
-    "highScore": "Pontuação mais alta",
-    "startGame": "Começar jogo",
-    "modes": "🎮 Modos de jogo",
-    "stats": "📊 Estatísticas",
-    "hint": "Use setas/WASD ou deslize para controlar",
-    "home": "Início do DopaBrain"
-  },
-  "screens": {
-    "back": "← Voltar",
-    "modes": "Modos de jogo",
-    "stats": "Estatísticas"
-  },
-  "modes": {
-    "wall": "Modo de parede",
-    "wallDesc": "Fim do jogo se você bater na parede",
-    "infinite": "Modo infinito",
-    "infiniteDesc": "Você pode passar pelas paredes"
-  },
-  "game": {
-    "tapToStart": "Toque para começar!",
-    "back": "Início do DopaBrain",
-    "gameOver": "Fim do jogo",
-    "newBest": "NOVO RECORDE!",
-    "resetConfirm": "Tem certeza que deseja redefinir todos os registros?",
-    "resetSuccess": "Registros redefinidos!",
-    "moreGames": "Mais jogos",
-    "topScores": "5 melhores pontuações",
-    "clearScores": "Apagar pontuações"
-  },
-  "related": {
-    "iqTest": "Teste de IQ Rápido",
-    "colorBlindness": "Teste de Sensibilidade de Cor"
-  },
-  "hud": {
-    "wallMode": "Modo Parede",
-    "infiniteMode": "Modo Infinito"
-  },
-  "pause": {
-    "title": "Pausa",
-    "resume": "Retomar",
-    "quit": "Menu"
-  },
-  "gameover": {
-    "title": "Fim do jogo 💥",
-    "score": "Pontuação",
-    "best": "Melhor",
-    "newRecord": "🎉 Novo recorde!",
-    "retry": "Tentar novamente",
-    "share": "📤 Compartilhar",
-    "menu": "🏠 Menu"
-  },
-  "stats_detail": {
-    "highScore": "Recorde",
-    "gamesPlayed": "Jogos jogados",
-    "foodEaten": "Comida comida",
-    "survivalTime": "Tempo total",
-    "minuteUnit": "min"
-  },
-  "recommendations": {
-    "title": "Tente estes também"
-  },
-  "ranks": {
-    "beginner": "Treinador iniciante de cobra",
-    "apprentice": "Treinador aprendiz de cobra",
-    "expert": "Treinador especialista em cobras",
-    "master": "Mestre treinador de cobra",
-    "legend": "Mestre legendário de cobras",
-    "god": "Deus do jogo da cobra"
-  },
-  "foods": {
-    "apple": "Maçã",
-    "bonus": "Bônus",
-    "diamond": "Diamante"
-  },
-  "powerups": {
-    "slow": "Lento",
-    "ghost": "Fantasma",
-    "double": "Pontos duplos",
-    "shield": "Escudo"
-  },
-  "error": {
-    "storage": "Algumas funções podem ser limitadas no modo privado.",
-    "data": "Erro ao carregar dados. Atualize a página.",
-    "canvas": "Problema de renderização. Tente novamente.",
-    "audio": "Áudio indisponível. Você pode continuar.",
-    "network": "Verifique sua conexão e tente novamente.",
-    "general": "Algo deu errado. Atualize ou tente novamente."
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "Reedição moderna do clássico jogo de cobra. Grátis no navegador e sem cadastro.",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "Como jogar Snake e fazer mais pontos",
-    "p1": "Use as setas, WASD ou deslize o dedo. No modo com paredes, a partida acaba ao bater na borda. No modo infinito, você sai do outro lado, mas surgem obstáculos a partir de 50 pontos.",
-    "p2": "Coma de novo em até três segundos para criar um combo, que dá pontos extras a cada mordida. A cobra acelera ao crescer: aproveite o centro no começo e siga a própria cauda quando faltar espaço.",
-    "p3": "Depois de comer, podem surgir bônus: lentidão, fantasma, pontos em dobro e escudo. Pegue os que estiverem no caminho; perseguir um distante costuma deixar você preso."
-  }
+ "meta": {
+  "title": "Jogo da cobrinha - Snake grátis online | DopaBrain",
+  "description": "Coma maçãs, desvie da cauda e veja até onde a cobrinha cresce. Jogo Snake grátis, sem cadastro."
+ },
+ "app": {
+  "title": "Jogo da cobrinha"
+ },
+ "mode": {
+  "pickMode": "Escolher tabuleiro",
+  "walls": "Com paredes",
+  "open": "Sem paredes",
+  "blocks": "Com blocos"
+ },
+ "speed": {
+  "pickSpeed": "Escolher velocidade",
+  "slow": "Devagar",
+  "normal": "Normal",
+  "fast": "Rápido"
+ },
+ "play": {
+  "touch": "Deslize ou toque em uma seta para começar",
+  "keys": "Aperte uma seta do teclado para começar",
+  "gold": "Maçã dourada: 3 pontos, mas some logo",
+  "scissors": "A tesoura corta a cauda pela metade",
+  "goal": "Meta {n}",
+  "best": "Recorde {n}",
+  "pause": "Pausar",
+  "resume": "Continuar",
+  "paused": "Pausado",
+  "sound": "Som",
+  "up": "Cima",
+  "down": "Baixo",
+  "left": "Esquerda",
+  "right": "Direita"
+ },
+ "end": {
+  "wall": "Você bateu na parede",
+  "tail": "Você bateu na cauda",
+  "block": "Você bateu em um bloco",
+  "full": "Você encheu o tabuleiro!",
+  "record": "Novo recorde!",
+  "toGoal": "Só mais {n} para chegar a {g}.",
+  "score": "Pontos: {n}",
+  "again": "Jogar de novo"
+ },
+ "tip": {
+  "wall": "Fique a uma casa da parede para ter espaço para virar.",
+  "tail": "Quando estiver comprida, siga a própria cauda em vez de entrar no meio.",
+  "block": "Antes de passar por um bloco, veja por onde vai sair."
+ },
+ "share": {
+  "button": "Compartilhar",
+  "copied": "Copiado!",
+  "error": "O link não foi copiado. Copie o endereço do navegador.",
+  "text": "Fiz {n} pontos no jogo da cobrinha! Você consegue crescer mais?"
+ },
+ "related": {
+  "title": "Experimente a seguir",
+  "animal": "Teste de Personalidade Animal",
+  "animalLine": "Encontre seu animal interior",
+  "color": "Teste de Sensibilidade de Cor",
+  "iq": "Teste de IQ Rápido",
+  "mines": "Campo Minado"
+ },
+ "help": {
+  "title": "Como jogar Snake e fazer mais pontos",
+  "p1": "Mova a cobrinha com as setas, WASD, deslizando ou com os botões. Cada maçã vale 1 ponto, aumenta a cauda em uma casa e acelera um pouco o jogo. Sem paredes, ela sai do outro lado. Com blocos, surge um novo a cada quatro maçãs.",
+  "p2": "Pegue maçãs douradas e tesouras só quando estiverem no caminho. Com a cauda longa, vá e volte a partir de uma borda e deixe o meio livre para durar mais."
+ },
+ "ui": {
+  "skip": "Pular para o conteúdo",
+  "theme": "Alternar claro e escuro",
+  "lang": "Mudar idioma",
+  "home": "DopaBrain Início"
+ }
 }

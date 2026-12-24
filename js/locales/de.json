@@ -1,107 +1,77 @@
 {
-  "app": {
-    "loading": "Wird geladen...",
-    "skipLink": "Zum Inhalt"
-  },
-  "menu": {
-    "subtitle": "Klassisches Schlangespiel",
-    "highScore": "Höchste Punktzahl",
-    "startGame": "Spiel starten",
-    "modes": "🎮 Spielmodi",
-    "stats": "📊 Statistiken",
-    "hint": "Verwenden Sie Pfeiltasten/WASD oder Wischen zum Steuern",
-    "home": "DopaBrain Startseite"
-  },
-  "screens": {
-    "back": "← Zurück",
-    "modes": "Spielmodi",
-    "stats": "Statistiken"
-  },
-  "modes": {
-    "wall": "Wandmodus",
-    "wallDesc": "Spiel endet bei Kollision mit Wand",
-    "infinite": "Unendlicher Modus",
-    "infiniteDesc": "Du kannst durch Wände gehen"
-  },
-  "game": {
-    "tapToStart": "Zum Starten tippen!",
-    "back": "DopaBrain Startseite",
-    "gameOver": "Spiel vorbei",
-    "newBest": "NEUER REKORD!",
-    "resetConfirm": "Möchten Sie alle Rekorde zurücksetzen?",
-    "resetSuccess": "Rekorde zurückgesetzt!",
-    "moreGames": "Mehr Spiele",
-    "topScores": "Die 5 besten Ergebnisse",
-    "clearScores": "Ergebnisse löschen"
-  },
-  "related": {
-    "iqTest": "Schneller IQ-Test",
-    "colorBlindness": "Farbempfindlichkeitstest"
-  },
-  "hud": {
-    "wallMode": "Wandmodus",
-    "infiniteMode": "Unendlichmodus"
-  },
-  "pause": {
-    "title": "Pausiert",
-    "resume": "Fortsetzen",
-    "quit": "Menü"
-  },
-  "gameover": {
-    "title": "Spiel vorbei 💥",
-    "score": "Punktzahl",
-    "best": "Beste",
-    "newRecord": "🎉 Neuer Rekord!",
-    "retry": "Erneut versuchen",
-    "share": "📤 Teilen",
-    "menu": "🏠 Menü"
-  },
-  "stats_detail": {
-    "highScore": "Highscore",
-    "gamesPlayed": "Gespielte Spiele",
-    "foodEaten": "Essen gegessen",
-    "survivalTime": "Gesamtzeit",
-    "minuteUnit": "Min"
-  },
-  "recommendations": {
-    "title": "Versuchen Sie auch diese"
-  },
-  "ranks": {
-    "beginner": "Anfänger-Schlangentrainer",
-    "apprentice": "Lehrling-Schlangentrainer",
-    "expert": "Experten-Schlangentrainer",
-    "master": "Meister-Schlangentrainer",
-    "legend": "Legendärer Schlangenmeister",
-    "god": "Schlangenspielbott"
-  },
-  "foods": {
-    "apple": "Apfel",
-    "bonus": "Bonus",
-    "diamond": "Diamant"
-  },
-  "powerups": {
-    "slow": "Langsam",
-    "ghost": "Geist",
-    "double": "Doppelte Punkte",
-    "shield": "Schild"
-  },
-  "error": {
-    "storage": "Einige Funktionen sind im privaten Modus eingeschränkt.",
-    "data": "Fehler beim Laden. Bitte Seite aktualisieren.",
-    "canvas": "Grafikfehler. Bitte erneut versuchen.",
-    "audio": "Audio nicht verfügbar. Sie können fortfahren.",
-    "network": "Bitte Verbindung prüfen und erneut versuchen.",
-    "general": "Etwas ist schiefgelaufen. Bitte aktualisieren oder erneut versuchen."
-  },
-  "head": {
-    "title": "Snake Classic | DopaBrain",
-    "description": "Modernes Remake des klassischen Schlangenspiels. Kostenlos im Browser, ohne Anmeldung.",
-    "name": "Snake Classic"
-  },
-  "help": {
-    "title": "So spielst du Snake und holst mehr Punkte",
-    "p1": "Steuere mit den Pfeiltasten, WASD oder durch Wischen. Im Wandmodus endet das Spiel am Rand. Im Endlosmodus kommst du auf der anderen Seite heraus, dafür erscheinen ab 50 Punkten Hindernisse.",
-    "p2": "Friss innerhalb von drei Sekunden erneut, um eine Kombo mit Bonuspunkten aufzubauen. Die Schlange wird mit der Länge schneller: Nutze anfangs die freie Mitte und folge bei wenig Platz deinem eigenen Schwanz.",
-    "p3": "Nach dem Fressen erscheinen manchmal Extras: Zeitlupe, Geist, doppelte Punkte und Schild. Nimm nur, was auf dem Weg liegt; wer weit entfernten Extras nachjagt, sitzt oft in der Falle."
-  }
+ "meta": {
+  "title": "Snake spielen - Kostenlos online ohne Anmeldung | DopaBrain",
+  "description": "Friss Äpfel, weich deinem Schwanz aus und sieh, wie lang du wirst. Snake kostenlos und ohne Anmeldung."
+ },
+ "app": {
+  "title": "Snake"
+ },
+ "mode": {
+  "pickMode": "Spielfeld wählen",
+  "walls": "Mit Wänden",
+  "open": "Ohne Wände",
+  "blocks": "Mit Blöcken"
+ },
+ "speed": {
+  "pickSpeed": "Tempo wählen",
+  "slow": "Langsam",
+  "normal": "Normal",
+  "fast": "Schnell"
+ },
+ "play": {
+  "touch": "Wische oder tippe auf einen Pfeil",
+  "keys": "Drück eine Pfeiltaste, um zu starten",
+  "gold": "Goldener Apfel: 3 Punkte, aber nur kurz da",
+  "scissors": "Die Schere halbiert deinen Schwanz",
+  "goal": "Ziel {n}",
+  "best": "Rekord {n}",
+  "pause": "Pause",
+  "resume": "Weiter",
+  "paused": "Pausiert",
+  "sound": "Ton",
+  "up": "Hoch",
+  "down": "Runter",
+  "left": "Links",
+  "right": "Rechts"
+ },
+ "end": {
+  "wall": "Du bist gegen die Wand gestoßen",
+  "tail": "Du hast dir in den Schwanz gebissen",
+  "block": "Du bist gegen einen Block gestoßen",
+  "full": "Du hast das ganze Feld gefüllt!",
+  "record": "Neuer Rekord!",
+  "toGoal": "Nur noch {n} bis {g}.",
+  "score": "Punkte: {n}",
+  "again": "Nochmal spielen"
+ },
+ "tip": {
+  "wall": "Lass ein Feld Abstand zur Wand, damit du wenden kannst.",
+  "tail": "Wenn du lang bist, folge deinem Schwanz, statt in die Mitte zu gehen.",
+  "block": "Schau dir den Ausweg an, bevor du an einem Block vorbeigehst."
+ },
+ "share": {
+  "button": "Teilen",
+  "copied": "Kopiert!",
+  "error": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
+  "text": "{n} Punkte in Snake! Wirst du länger?"
+ },
+ "related": {
+  "title": "Probier als Nächstes",
+  "animal": "Tier-Persönlichkeitstest",
+  "animalLine": "Finde dein inneres Tier",
+  "color": "Farbempfindlichkeitstest",
+  "iq": "Schneller IQ-Test",
+  "mines": "Minesweeper"
+ },
+ "help": {
+  "title": "So spielst du Snake und holst mehr Punkte",
+  "p1": "Steuere mit den Pfeiltasten, WASD, Wischen oder den Pfeilen auf dem Bildschirm. Jeder Apfel bringt 1 Punkt, verlängert den Schwanz um ein Feld und macht das Spiel etwas schneller. Ohne Wände kommst du auf der anderen Seite wieder heraus. Mit Blöcken kommt nach je vier Äpfeln ein neuer dazu.",
+  "p2": "Hol dir goldene Äpfel und Scheren nur, wenn sie auf deinem Weg liegen. Mit langem Schwanz läufst du am besten vom Rand aus hin und her und hältst die Mitte frei."
+ },
+ "ui": {
+  "skip": "Zum Inhalt springen",
+  "theme": "Hell oder dunkel",
+  "lang": "Sprache ändern",
+  "home": "DopaBrain Startseite"
+ }
 }

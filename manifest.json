@@ -1,16 +1,28 @@
 {
-  "name": "Snake Classic",
+  "name": "Snake Game",
   "short_name": "Snake",
-  "description": "Play a neon Snake game in wall or wraparound mode.",
+  "description": "Eat apples, dodge your tail and see how long you can get. A free Snake game that starts right away, no sign-up.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0f0f23",
-  "theme_color": "#2ecc71",
-  "categories": ["games"],
+  "background_color": "#E4EDF2",
+  "theme_color": "#E4EDF2",
+  "categories": [
+    "games"
+  ],
   "icons": [
-    { "src": "icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
